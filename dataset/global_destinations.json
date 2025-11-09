@@ -1,0 +1,2432 @@
+[
+  {
+    "LATITUDE": 22.306927,
+    "LONGITUDE": 114.183064,
+    "NAME": "Hong Kong",
+    "MEGANAME": "Hong Kong",
+    "ADM0NAME": "Hong Kong S.A.R.",
+    "ADM1NAME": null,
+    "SOV0NAME": "China",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 33.991924,
+    "LONGITUDE": -118.181926,
+    "NAME": "Los Angeles",
+    "MEGANAME": "Los Angeles-Long Beach-Santa Ana",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "California",
+    "SOV0NAME": "United States",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 38.901495,
+    "LONGITUDE": -77.011364,
+    "NAME": "Washington,  D.C.",
+    "MEGANAME": "Washington, D.C.",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "District of Columbia",
+    "SOV0NAME": "United States",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 40.751925,
+    "LONGITUDE": -73.981963,
+    "NAME": "New York",
+    "MEGANAME": "New York-Newark",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "New York",
+    "SOV0NAME": "United States",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 51.501941,
+    "LONGITUDE": -0.118668,
+    "NAME": "London",
+    "MEGANAME": "London",
+    "ADM0NAME": "United Kingdom",
+    "ADM1NAME": "Westminster",
+    "SOV0NAME": "United Kingdom",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 41.106942,
+    "LONGITUDE": 29.008056,
+    "NAME": "Istanbul",
+    "MEGANAME": "Istanbul",
+    "ADM0NAME": "Turkey",
+    "ADM1NAME": "Istanbul",
+    "SOV0NAME": "Turkey",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 24.642779,
+    "LONGITUDE": 46.770796,
+    "NAME": "Riyadh",
+    "MEGANAME": "Ar-Riyadh",
+    "ADM0NAME": "Saudi Arabia",
+    "ADM1NAME": "Ar Riyad",
+    "SOV0NAME": "Saudi Arabia",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -33.918065,
+    "LONGITUDE": 18.433042,
+    "NAME": "Cape Town",
+    "MEGANAME": "Cape Town",
+    "ADM0NAME": "South Africa",
+    "ADM1NAME": "Western Cape",
+    "SOV0NAME": "South Africa",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 55.75411,
+    "LONGITUDE": 37.613577,
+    "NAME": "Moscow",
+    "MEGANAME": "Moskva",
+    "ADM0NAME": "Russia",
+    "ADM1NAME": "Moskva",
+    "SOV0NAME": "Russia",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 19.444388,
+    "LONGITUDE": -99.132934,
+    "NAME": "Mexico City",
+    "MEGANAME": "Ciudad de Mdxico",
+    "ADM0NAME": "Mexico",
+    "ADM1NAME": "Distrito Federal",
+    "SOV0NAME": "Mexico",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 6.445208,
+    "LONGITUDE": 3.389585,
+    "NAME": "Lagos",
+    "MEGANAME": "Lagos",
+    "ADM0NAME": "Nigeria",
+    "ADM1NAME": "Lagos",
+    "SOV0NAME": "Nigeria",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 41.897902,
+    "LONGITUDE": 12.481313,
+    "NAME": "Rome",
+    "MEGANAME": "Rome",
+    "ADM0NAME": "Italy",
+    "ADM1NAME": "Lazio",
+    "SOV0NAME": "Italy",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 39.930838,
+    "LONGITUDE": 116.38634,
+    "NAME": "Beijing",
+    "MEGANAME": "Beijing",
+    "ADM0NAME": "China",
+    "ADM1NAME": "Beijing",
+    "SOV0NAME": "China",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 1.294979,
+    "LONGITUDE": 103.853875,
+    "NAME": "Singapore",
+    "MEGANAME": "Singapore",
+    "ADM0NAME": "Singapore",
+    "ADM1NAME": null,
+    "SOV0NAME": "Singapore",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -6.172472,
+    "LONGITUDE": 106.827492,
+    "NAME": "Jakarta",
+    "MEGANAME": "Jakarta",
+    "ADM0NAME": "Indonesia",
+    "ADM1NAME": "Jakarta Raya",
+    "SOV0NAME": "Indonesia",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -1.281401,
+    "LONGITUDE": 36.814711,
+    "NAME": "Nairobi",
+    "MEGANAME": "Nairobi",
+    "ADM0NAME": "Kenya",
+    "ADM1NAME": "Nairobi",
+    "SOV0NAME": "Kenya",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -33.918065,
+    "LONGITUDE": 151.183234,
+    "NAME": "Sydney",
+    "MEGANAME": "Sydney",
+    "ADM0NAME": "Australia",
+    "ADM1NAME": "New South Wales",
+    "SOV0NAME": "Australia",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -22.923077,
+    "LONGITUDE": -43.226967,
+    "NAME": "Rio de Janeiro",
+    "MEGANAME": "Rio de Janeiro",
+    "ADM0NAME": "Brazil",
+    "ADM1NAME": "Rio de Janeiro",
+    "SOV0NAME": "Brazil",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 22.496915,
+    "LONGITUDE": 88.32273,
+    "NAME": "Kolkata",
+    "MEGANAME": "Kolkata",
+    "ADM0NAME": "India",
+    "ADM1NAME": "West Bengal",
+    "SOV0NAME": "India",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -33.448068,
+    "LONGITUDE": -70.668987,
+    "NAME": "Santiago",
+    "MEGANAME": "Santiago",
+    "ADM0NAME": "Chile",
+    "ADM1NAME": "Regi\u00f3n Metropolitana de Santiago",
+    "SOV0NAME": "Chile",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": -23.556734,
+    "LONGITUDE": -46.626966,
+    "NAME": "S\u00e3o Paulo",
+    "MEGANAME": "S",
+    "ADM0NAME": "Brazil",
+    "ADM1NAME": "S\u00e3o Paulo",
+    "SOV0NAME": "Brazil",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 19.018936,
+    "LONGITUDE": 72.855043,
+    "NAME": "Mumbai",
+    "MEGANAME": "Mumbai",
+    "ADM0NAME": "India",
+    "ADM1NAME": "Maharashtra",
+    "SOV0NAME": "India",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 35.686963,
+    "LONGITUDE": 139.749462,
+    "NAME": "Tokyo",
+    "MEGANAME": "Tokyo",
+    "ADM0NAME": "Japan",
+    "ADM1NAME": "Tokyo",
+    "SOV0NAME": "Japan",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 31.218398,
+    "LONGITUDE": 121.434559,
+    "NAME": "Shanghai",
+    "MEGANAME": "Shanghai",
+    "ADM0NAME": "China",
+    "ADM1NAME": "Shanghai",
+    "SOV0NAME": "China",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 30.051906,
+    "LONGITUDE": 31.248022,
+    "NAME": "Cairo",
+    "MEGANAME": "Al-Qahirah",
+    "ADM0NAME": "Egypt",
+    "ADM1NAME": "Al Qahirah",
+    "SOV0NAME": "Egypt",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 4.598369,
+    "LONGITUDE": -74.08529,
+    "NAME": "Bogota",
+    "MEGANAME": "Bogota",
+    "ADM0NAME": "Colombia",
+    "ADM1NAME": "Bogota",
+    "SOV0NAME": "Colombia",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 48.868639,
+    "LONGITUDE": 2.33139,
+    "NAME": "Paris",
+    "MEGANAME": "Paris",
+    "ADM0NAME": "France",
+    "ADM1NAME": "\u00cele-de-France",
+    "SOV0NAME": "French Republic",
+    "SCALERANK": 0
+  },
+  {
+    "LATITUDE": 46.210008,
+    "LONGITUDE": 6.140028,
+    "NAME": "Geneva",
+    "MEGANAME": null,
+    "ADM0NAME": "Switzerland",
+    "ADM1NAME": "Gen\u00e8ve",
+    "SOV0NAME": "Switzerland",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 52.351915,
+    "LONGITUDE": 4.914694,
+    "NAME": "Amsterdam",
+    "MEGANAME": "Amsterdam",
+    "ADM0NAME": "Netherlands",
+    "ADM1NAME": "Noord-Holland",
+    "SOV0NAME": "Kingdom of the Netherlands",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -26.168099,
+    "LONGITUDE": 28.028064,
+    "NAME": "Johannesburg",
+    "MEGANAME": "Johannesburg",
+    "ADM0NAME": "South Africa",
+    "ADM1NAME": "Gauteng",
+    "SOV0NAME": "South Africa",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 14.717778,
+    "LONGITUDE": -17.475076,
+    "NAME": "Dakar",
+    "MEGANAME": "Dakar",
+    "ADM0NAME": "Senegal",
+    "ADM1NAME": "Dakar",
+    "SOV0NAME": "Senegal",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -12.046067,
+    "LONGITUDE": -77.052008,
+    "NAME": "Lima",
+    "MEGANAME": "Lima",
+    "ADM0NAME": "Peru",
+    "ADM1NAME": "Lima",
+    "SOV0NAME": "Peru",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 13.751945,
+    "LONGITUDE": 100.514699,
+    "NAME": "Bangkok",
+    "MEGANAME": "Krung Thep",
+    "ADM0NAME": "Thailand",
+    "ADM1NAME": "Bangkok Metropolis",
+    "SOV0NAME": "Thailand",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 59.352706,
+    "LONGITUDE": 18.095389,
+    "NAME": "Stockholm",
+    "MEGANAME": "Stockholm",
+    "ADM0NAME": "Sweden",
+    "ADM1NAME": "Stockholm",
+    "SOV0NAME": "Sweden",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 40.401972,
+    "LONGITUDE": -3.685298,
+    "NAME": "Madrid",
+    "MEGANAME": "Madrid",
+    "ADM0NAME": "Spain",
+    "ADM1NAME": "Comunidad de Madrid",
+    "SOV0NAME": "Kingdom of Spain",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 29.82192,
+    "LONGITUDE": -95.341925,
+    "NAME": "Houston",
+    "MEGANAME": "Houston",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "Texas",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 25.231942,
+    "LONGITUDE": 55.278029,
+    "NAME": "Dubai",
+    "MEGANAME": "Dubayy",
+    "ADM0NAME": "United Arab Emirates",
+    "ADM1NAME": "Dubay",
+    "SOV0NAME": "United Arab Emirates",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 50.435313,
+    "LONGITUDE": 30.514682,
+    "NAME": "Kyiv",
+    "MEGANAME": "Kyiv",
+    "ADM0NAME": "Ukraine",
+    "ADM1NAME": "Kiev",
+    "SOV0NAME": "Ukraine",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 41.831937,
+    "LONGITUDE": -87.752001,
+    "NAME": "Chicago",
+    "MEGANAME": "Chicago",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "Illinois",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 33.83196,
+    "LONGITUDE": -84.401895,
+    "NAME": "Atlanta",
+    "MEGANAME": "Atlanta",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "Georgia",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 25.789557,
+    "LONGITUDE": -80.226052,
+    "NAME": "Miami",
+    "MEGANAME": "Miami",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "Florida",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 33.601922,
+    "LONGITUDE": -7.618313,
+    "NAME": "Casablanca",
+    "MEGANAME": "Dar-el-Beida",
+    "ADM0NAME": "Morocco",
+    "ADM1NAME": "Grand Casablanca",
+    "SOV0NAME": "Morocco",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 39.741134,
+    "LONGITUDE": -104.985962,
+    "NAME": "Denver",
+    "MEGANAME": "Denver-Aurora",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "Colorado",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 37.769196,
+    "LONGITUDE": -122.417169,
+    "NAME": "San Francisco",
+    "MEGANAME": "San Francisco-Oakland",
+    "ADM0NAME": "United States of America",
+    "ADM1NAME": "California",
+    "SOV0NAME": "United States",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 41.313648,
+    "LONGITUDE": 69.292987,
+    "NAME": "Tashkent",
+    "MEGANAME": "Tashkent",
+    "ADM0NAME": "Uzbekistan",
+    "ADM1NAME": "Tashkent",
+    "SOV0NAME": "Uzbekistan",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 37.568295,
+    "LONGITUDE": 126.997785,
+    "NAME": "Seoul",
+    "MEGANAME": "Seoul",
+    "ADM0NAME": "South Korea",
+    "ADM1NAME": "Seoul",
+    "SOV0NAME": "Korea, South",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 10.502944,
+    "LONGITUDE": -66.918983,
+    "NAME": "Caracas",
+    "MEGANAME": "Caracas",
+    "ADM0NAME": "Venezuela",
+    "ADM1NAME": "Distrito Capital",
+    "SOV0NAME": "Venezuela",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 25.671941,
+    "LONGITUDE": -100.331931,
+    "NAME": "Monterrey",
+    "MEGANAME": "Monterrey",
+    "ADM0NAME": "Mexico",
+    "ADM1NAME": "Nuevo Le\u00f3n",
+    "SOV0NAME": "Mexico",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -36.848055,
+    "LONGITUDE": 174.763027,
+    "NAME": "Auckland",
+    "MEGANAME": "Auckland",
+    "ADM0NAME": "New Zealand",
+    "ADM1NAME": "Auckland",
+    "SOV0NAME": "New Zealand",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 25.035833,
+    "LONGITUDE": 121.568333,
+    "NAME": "Taipei",
+    "MEGANAME": "Taipei",
+    "ADM0NAME": "Taiwan",
+    "ADM1NAME": "Taipei City",
+    "SOV0NAME": "Taiwan",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -37.818086,
+    "LONGITUDE": 144.97307,
+    "NAME": "Melbourne",
+    "MEGANAME": "Melbourne",
+    "ADM0NAME": "Australia",
+    "ADM1NAME": "Victoria",
+    "SOV0NAME": "Australia",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 34.518636,
+    "LONGITUDE": 69.181314,
+    "NAME": "Kabul",
+    "MEGANAME": "Kabul",
+    "ADM0NAME": "Afghanistan",
+    "ADM1NAME": "Kabul",
+    "SOV0NAME": "Afghanistan",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -34.600556,
+    "LONGITUDE": -58.399477,
+    "NAME": "Buenos Aires",
+    "MEGANAME": "Buenos Aires",
+    "ADM0NAME": "Argentina",
+    "ADM1NAME": "Ciudad de Buenos Aires",
+    "SOV0NAME": "Argentina",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 43.701926,
+    "LONGITUDE": -79.421967,
+    "NAME": "Toronto",
+    "MEGANAME": "Toronto",
+    "ADM0NAME": "Canada",
+    "ADM1NAME": "Ontario",
+    "SOV0NAME": "Canada",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 49.275362,
+    "LONGITUDE": -123.12359,
+    "NAME": "Vancouver",
+    "MEGANAME": "Vancouver",
+    "ADM0NAME": "Canada",
+    "ADM1NAME": "British Columbia",
+    "SOV0NAME": "Canada",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 35.673889,
+    "LONGITUDE": 51.422398,
+    "NAME": "Tehran",
+    "MEGANAME": "Tehran",
+    "ADM0NAME": "Iran",
+    "ADM1NAME": "Tehran",
+    "SOV0NAME": "Iran",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 9.035256,
+    "LONGITUDE": 38.698059,
+    "NAME": "Addis Ababa",
+    "MEGANAME": "Addis Ababa",
+    "ADM0NAME": "Ethiopia",
+    "ADM1NAME": "Addis Ababa",
+    "SOV0NAME": "Ethiopia",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 48.201961,
+    "LONGITUDE": 16.364693,
+    "NAME": "Vienna",
+    "MEGANAME": "Wien",
+    "ADM0NAME": "Austria",
+    "ADM1NAME": "Wien",
+    "SOV0NAME": "Austria",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 37.985272,
+    "LONGITUDE": 23.731375,
+    "NAME": "Athens",
+    "MEGANAME": "Athnnai",
+    "ADM0NAME": "Greece",
+    "ADM1NAME": "Attiki",
+    "SOV0NAME": "Greece",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 33.340594,
+    "LONGITUDE": 44.391923,
+    "NAME": "Baghdad",
+    "MEGANAME": "Baghdad",
+    "ADM0NAME": "Iraq",
+    "ADM1NAME": "Baghdad",
+    "SOV0NAME": "Iraq",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 52.523765,
+    "LONGITUDE": 13.399603,
+    "NAME": "Berlin",
+    "MEGANAME": "Berlin",
+    "ADM0NAME": "Germany",
+    "ADM1NAME": "Berlin",
+    "SOV0NAME": "Germany",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 43.806958,
+    "LONGITUDE": 87.57306,
+    "NAME": "\u00dcr\u00fcmqi",
+    "MEGANAME": "Cramqi (Wulumqi)",
+    "ADM0NAME": "China",
+    "ADM1NAME": "Xinjiang Uygur",
+    "SOV0NAME": "China",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 30.671946,
+    "LONGITUDE": 104.068074,
+    "NAME": "Chengdu",
+    "MEGANAME": "Chengdu",
+    "ADM0NAME": "China",
+    "ADM1NAME": "Sichuan",
+    "SOV0NAME": "China",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 14.606105,
+    "LONGITUDE": 120.980271,
+    "NAME": "Manila",
+    "MEGANAME": "Manila",
+    "ADM0NAME": "Philippines",
+    "ADM1NAME": "Metropolitan Manila",
+    "SOV0NAME": "Philippines",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": -4.327778,
+    "LONGITUDE": 15.313026,
+    "NAME": "Kinshasa",
+    "MEGANAME": "Kinshasa",
+    "ADM0NAME": "Congo (Kinshasa)",
+    "ADM1NAME": "Kinshasa City",
+    "SOV0NAME": "Congo (Kinshasa)",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 28.600023,
+    "LONGITUDE": 77.19998,
+    "NAME": "New Delhi",
+    "MEGANAME": null,
+    "ADM0NAME": "India",
+    "ADM1NAME": "Delhi",
+    "SOV0NAME": "India",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 12.971941,
+    "LONGITUDE": 77.558064,
+    "NAME": "Bengaluru",
+    "MEGANAME": "Bangalore",
+    "ADM0NAME": "India",
+    "ADM1NAME": "Karnataka",
+    "SOV0NAME": "India",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 34.751981,
+    "LONGITUDE": 135.458199,
+    "NAME": "\u014csaka",
+    "MEGANAME": "Osaka-Kobe",
+    "ADM0NAME": "Japan",
+    "ADM1NAME": "Osaka",
+    "SOV0NAME": "Japan",
+    "SCALERANK": 1
+  },
+  {
+    "LATITUDE": 6.314582,
+    "LONGITUDE": -10.79966,
+    "NAME": "Monrovia",
+    "MEGANAME": "Monrovia",
+    "ADM0NAME": "Liberia",
+    "ADM1NAME": "Montserrado",
+    "SOV0NAME": "Liberia",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 53.335007,
+    "LONGITUDE": -6.250852,
+    "NAME": "Dublin",
+    "MEGANAME": "Dublin",
+    "ADM0NAME": "Ireland",
+    "ADM1NAME": "Dublin",
+    "SOV0NAME": "Ireland",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": -6.798067,
+    "LONGITUDE": 39.266396,
+    "NAME": "Dar es Salaam",
+    "MEGANAME": "Dar es Salaam",
+    "ADM0NAME": "Tanzania",
+    "ADM1NAME": "Dar-Es-Salaam",
+    "SOV0NAME": "United Republic of Tanzania",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 39.021385,
+    "LONGITUDE": 125.752745,
+    "NAME": "Pyongyang",
+    "MEGANAME": "P'yongyang",
+    "ADM0NAME": "North Korea",
+    "ADM1NAME": "P'yongyang",
+    "SOV0NAME": "Korea, North",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 52.251947,
+    "LONGITUDE": 20.998054,
+    "NAME": "Warsaw",
+    "MEGANAME": "Warszawa",
+    "ADM0NAME": "Poland",
+    "ADM1NAME": "Masovian",
+    "SOV0NAME": "Poland",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 59.918636,
+    "LONGITUDE": 10.748033,
+    "NAME": "Oslo",
+    "MEGANAME": "Oslo",
+    "ADM0NAME": "Norway",
+    "ADM1NAME": "Oslo",
+    "SOV0NAME": "Kingdom of Norway",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 33.50198,
+    "LONGITUDE": 36.29805,
+    "NAME": "Damascus",
+    "MEGANAME": "Dimashq",
+    "ADM0NAME": "Syria",
+    "ADM1NAME": "Damascus",
+    "SOV0NAME": "Syria",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 38.724669,
+    "LONGITUDE": -9.146812,
+    "NAME": "Lisbon",
+    "MEGANAME": "Lisboa",
+    "ADM0NAME": "Portugal",
+    "ADM1NAME": "Lisboa",
+    "SOV0NAME": "Portugal",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 44.435318,
+    "LONGITUDE": 26.098001,
+    "NAME": "Bucharest",
+    "MEGANAME": "Bucuresti",
+    "ADM0NAME": "Romania",
+    "ADM1NAME": "Bucharest",
+    "SOV0NAME": "Romania",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 15.356679,
+    "LONGITUDE": 44.204648,
+    "NAME": "Sanaa",
+    "MEGANAME": "Sana'a'",
+    "ADM0NAME": "Yemen",
+    "ADM1NAME": "Amanat Al Asimah",
+    "SOV0NAME": "Yemen",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 39.929184,
+    "LONGITUDE": 32.862446,
+    "NAME": "Ankara",
+    "MEGANAME": "Ankara",
+    "ADM0NAME": "Turkey",
+    "ADM1NAME": "Ankara",
+    "SOV0NAME": "Turkey",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 21.035273,
+    "LONGITUDE": 105.848068,
+    "NAME": "Hanoi",
+    "MEGANAME": "Hh Noi",
+    "ADM0NAME": "Vietnam",
+    "ADM1NAME": "Th\u00e1i Nguy\u00ean",
+    "SOV0NAME": "Vietnam",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 15.590024,
+    "LONGITUDE": 32.532233,
+    "NAME": "Khartoum",
+    "MEGANAME": "Al-Khartum",
+    "ADM0NAME": "Sudan",
+    "ADM1NAME": "Khartoum",
+    "SOV0NAME": "Sudan",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 47.501952,
+    "LONGITUDE": 19.081375,
+    "NAME": "Budapest",
+    "MEGANAME": "Budapest",
+    "ADM0NAME": "Hungary",
+    "ADM1NAME": "Budapest",
+    "SOV0NAME": "Hungary",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 3.168612,
+    "LONGITUDE": 101.698037,
+    "NAME": "Kuala Lumpur",
+    "MEGANAME": "Kuala Lumpur",
+    "ADM0NAME": "Malaysia",
+    "ADM1NAME": "Selangor",
+    "SOV0NAME": "Malaysia",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 50.085283,
+    "LONGITUDE": 14.464034,
+    "NAME": "Prague",
+    "MEGANAME": "Praha",
+    "ADM0NAME": "Czechia",
+    "ADM1NAME": "Prague",
+    "SOV0NAME": "Czechia",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 23.133905,
+    "LONGITUDE": -82.366128,
+    "NAME": "Havana",
+    "MEGANAME": "La Habana",
+    "ADM0NAME": "Cuba",
+    "ADM1NAME": "Ciudad de la Habana",
+    "SOV0NAME": "Cuba",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 36.765011,
+    "LONGITUDE": 3.048607,
+    "NAME": "Algiers",
+    "MEGANAME": "El Djazasr",
+    "ADM0NAME": "Algeria",
+    "ADM1NAME": "Alger",
+    "SOV0NAME": "Algeria",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": -8.83634,
+    "LONGITUDE": 13.232481,
+    "NAME": "Luanda",
+    "MEGANAME": "Luanda",
+    "ADM0NAME": "Angola",
+    "ADM1NAME": "Luanda",
+    "SOV0NAME": "Angola",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 23.725006,
+    "LONGITUDE": 90.406634,
+    "NAME": "Dhaka",
+    "MEGANAME": "Dhaka",
+    "ADM0NAME": "Bangladesh",
+    "ADM1NAME": "Dhaka",
+    "SOV0NAME": "Bangladesh",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 50.835263,
+    "LONGITUDE": 4.331371,
+    "NAME": "Brussels",
+    "MEGANAME": "Bruxelles-Brussel",
+    "ADM0NAME": "Belgium",
+    "ADM1NAME": "Brussels",
+    "SOV0NAME": "Belgium",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": -15.781394,
+    "LONGITUDE": -47.917998,
+    "NAME": "Bras\u00edlia",
+    "MEGANAME": "Brasglia",
+    "ADM0NAME": "Brazil",
+    "ADM1NAME": "Distrito Federal",
+    "SOV0NAME": "Brazil",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 5.321943,
+    "LONGITUDE": -4.041994,
+    "NAME": "Abidjan",
+    "MEGANAME": "Abidjan",
+    "ADM0NAME": "Ivory Coast",
+    "ADM1NAME": "Lagunes",
+    "SOV0NAME": "Ivory Coast",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 16.7853,
+    "LONGITUDE": 96.164732,
+    "NAME": "Yangon",
+    "MEGANAME": "Yangon",
+    "ADM0NAME": "Myanmar",
+    "ADM1NAME": "Yangon",
+    "SOV0NAME": "Myanmar",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 60.177509,
+    "LONGITUDE": 24.932181,
+    "NAME": "Helsinki",
+    "MEGANAME": "Helsinki",
+    "ADM0NAME": "Finland",
+    "ADM1NAME": "Southern Finland",
+    "SOV0NAME": "Finland",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 32.081937,
+    "LONGITUDE": 34.768066,
+    "NAME": "Tel Aviv",
+    "MEGANAME": "Tel Aviv-Yafo",
+    "ADM0NAME": "Israel",
+    "ADM1NAME": "Tel Aviv",
+    "SOV0NAME": "Israel",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 32.8925,
+    "LONGITUDE": 13.180012,
+    "NAME": "Tripoli",
+    "MEGANAME": "Tarabulus",
+    "ADM0NAME": "Libya",
+    "ADM1NAME": "Tajura' wa an Nawahi al Arba",
+    "SOV0NAME": "Libya",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 5.551981,
+    "LONGITUDE": -0.218662,
+    "NAME": "Accra",
+    "MEGANAME": "Accra",
+    "ADM0NAME": "Ghana",
+    "ADM1NAME": "Greater Accra",
+    "SOV0NAME": "Ghana",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 18.472019,
+    "LONGITUDE": -69.902031,
+    "NAME": "Santo Domingo",
+    "MEGANAME": "Santo Domingo",
+    "ADM0NAME": "Dominican Republic",
+    "ADM1NAME": "Distrito Nacional",
+    "SOV0NAME": "Dominican Republic",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 55.68051,
+    "LONGITUDE": 12.56154,
+    "NAME": "K\u00f8benhavn",
+    "MEGANAME": "K",
+    "ADM0NAME": "Denmark",
+    "ADM1NAME": "Hovedstaden",
+    "SOV0NAME": "Denmark",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 29.371664,
+    "LONGITUDE": 47.976355,
+    "NAME": "Kuwait City",
+    "MEGANAME": "Al Kuwayt (Kuwait City)",
+    "ADM0NAME": "Kuwait",
+    "ADM1NAME": "Al Kuwayt",
+    "SOV0NAME": "Kuwait",
+    "SCALERANK": 2
+  },
+  {
+    "LATITUDE": 43.850022,
+    "LONGITUDE": 18.383002,
+    "NAME": "Sarajevo",
+    "MEGANAME": null,
+    "ADM0NAME": "Bosnia and Herzegovina",
+    "ADM1NAME": "Sarajevo",
+    "SOV0NAME": "Bosnia and Herzegovina",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 12.372262,
+    "LONGITUDE": -1.52667,
+    "NAME": "Ouagadougou",
+    "MEGANAME": "Ouagadougou",
+    "ADM0NAME": "Burkina Faso",
+    "ADM1NAME": "Kadiogo",
+    "SOV0NAME": "Burkina Faso",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -35.283029,
+    "LONGITUDE": 149.129026,
+    "NAME": "Canberra",
+    "MEGANAME": null,
+    "ADM0NAME": "Australia",
+    "ADM1NAME": "Australian Capital Territory",
+    "SOV0NAME": "Australia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 27.472986,
+    "LONGITUDE": 89.639014,
+    "NAME": "Thimphu",
+    "MEGANAME": null,
+    "ADM0NAME": "Bhutan",
+    "ADM1NAME": "Thimphu",
+    "SOV0NAME": "Bhutan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 19.768503,
+    "LONGITUDE": 96.116673,
+    "NAME": "Naypyidaw",
+    "MEGANAME": "Nay Pyi Taw",
+    "ADM0NAME": "Myanmar",
+    "ADM1NAME": "Mandalay",
+    "SOV0NAME": "Myanmar",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 53.901923,
+    "LONGITUDE": 27.564681,
+    "NAME": "Minsk",
+    "MEGANAME": "Minsk",
+    "ADM0NAME": "Belarus",
+    "ADM1NAME": "Minsk",
+    "SOV0NAME": "Belarus",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 42.685295,
+    "LONGITUDE": 23.314708,
+    "NAME": "Sofia",
+    "MEGANAME": "Sofia",
+    "ADM0NAME": "Bulgaria",
+    "ADM1NAME": "Grad Sofiya",
+    "SOV0NAME": "Bulgaria",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 6.401954,
+    "LONGITUDE": 2.518045,
+    "NAME": "Cotonou",
+    "MEGANAME": "Cotonou",
+    "ADM0NAME": "Benin",
+    "ADM1NAME": "Ou\u00e9m\u00e9",
+    "SOV0NAME": "Benin",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -24.646314,
+    "LONGITUDE": 25.911948,
+    "NAME": "Gaborone",
+    "MEGANAME": null,
+    "ADM0NAME": "Botswana",
+    "ADM1NAME": "South-East",
+    "SOV0NAME": "Botswana",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -21.138512,
+    "LONGITUDE": -175.220565,
+    "NAME": "Nuku'alofa",
+    "MEGANAME": null,
+    "ADM0NAME": "Tonga",
+    "ADM1NAME": null,
+    "SOV0NAME": "Tonga",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 0.333402,
+    "LONGITUDE": 6.733325,
+    "NAME": "S\u00e3o Tom\u00e9",
+    "MEGANAME": null,
+    "ADM0NAME": "Sao Tome and Principe",
+    "ADM1NAME": null,
+    "SOV0NAME": "Sao Tome and Principe",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -4.616632,
+    "LONGITUDE": 55.44999,
+    "NAME": "Victoria",
+    "MEGANAME": null,
+    "ADM0NAME": "Seychelles",
+    "ADM1NAME": null,
+    "SOV0NAME": "Seychelles",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -13.841545,
+    "LONGITUDE": -171.738642,
+    "NAME": "Apia",
+    "MEGANAME": null,
+    "ADM0NAME": "Samoa",
+    "ADM1NAME": null,
+    "SOV0NAME": "Samoa",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 35.899733,
+    "LONGITUDE": 14.514711,
+    "NAME": "Valletta",
+    "MEGANAME": null,
+    "ADM0NAME": "Malta",
+    "ADM1NAME": null,
+    "SOV0NAME": "Malta",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 4.166708,
+    "LONGITUDE": 73.499948,
+    "NAME": "Mal\u00e9",
+    "MEGANAME": null,
+    "ADM0NAME": "Maldives",
+    "ADM1NAME": null,
+    "SOV0NAME": "Maldives",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 31.778408,
+    "LONGITUDE": 35.206626,
+    "NAME": "Jerusalem",
+    "MEGANAME": null,
+    "ADM0NAME": "Israel",
+    "ADM1NAME": "Jerusalem",
+    "SOV0NAME": "Israel",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 25.08339,
+    "LONGITUDE": -77.350044,
+    "NAME": "Nassau",
+    "MEGANAME": null,
+    "ADM0NAME": "The Bahamas",
+    "ADM1NAME": null,
+    "SOV0NAME": "Bahamas, The",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 35.166677,
+    "LONGITUDE": 33.366635,
+    "NAME": "Nicosia",
+    "MEGANAME": null,
+    "ADM0NAME": "Cyprus",
+    "ADM1NAME": null,
+    "SOV0NAME": "Cyprus",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -41.299988,
+    "LONGITUDE": 174.783266,
+    "NAME": "Wellington",
+    "MEGANAME": null,
+    "ADM0NAME": "New Zealand",
+    "ADM1NAME": "Manawatu-Wanganui",
+    "SOV0NAME": "New Zealand",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -16.496028,
+    "LONGITUDE": -68.151931,
+    "NAME": "La Paz",
+    "MEGANAME": "La Paz",
+    "ADM0NAME": "Bolivia",
+    "ADM1NAME": "La Paz",
+    "SOV0NAME": "Bolivia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 9.560022,
+    "LONGITUDE": 44.06531,
+    "NAME": "Hargeisa",
+    "MEGANAME": null,
+    "ADM0NAME": "Somaliland",
+    "ADM1NAME": null,
+    "SOV0NAME": "Somaliland",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 14.916698,
+    "LONGITUDE": -23.516689,
+    "NAME": "Praia",
+    "MEGANAME": null,
+    "ADM0NAME": "Cape Verde",
+    "ADM1NAME": null,
+    "SOV0NAME": "Cape Verde",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 11.551976,
+    "LONGITUDE": 104.914689,
+    "NAME": "Phnom Penh",
+    "MEGANAME": "Phnum Penh",
+    "ADM0NAME": "Cambodia",
+    "ADM1NAME": "Phnom Penh",
+    "SOV0NAME": "Cambodia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 40.183097,
+    "LONGITUDE": 44.511606,
+    "NAME": "Yerevan",
+    "MEGANAME": "Yerevan",
+    "ADM0NAME": "Armenia",
+    "ADM1NAME": "Erevan",
+    "SOV0NAME": "Armenia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 33.701942,
+    "LONGITUDE": 73.164689,
+    "NAME": "Islamabad",
+    "MEGANAME": "Islamabad",
+    "ADM0NAME": "Pakistan",
+    "ADM1NAME": "F.C.T.",
+    "SOV0NAME": "Pakistan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 27.718638,
+    "LONGITUDE": 85.314696,
+    "NAME": "Kathmandu",
+    "MEGANAME": "Kathmandu",
+    "ADM0NAME": "Nepal",
+    "ADM1NAME": "Bhaktapur",
+    "SOV0NAME": "Nepal",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -29.119994,
+    "LONGITUDE": 26.229913,
+    "NAME": "Bloemfontein",
+    "MEGANAME": null,
+    "ADM0NAME": "South Africa",
+    "ADM1NAME": "Orange Free State",
+    "SOV0NAME": "South Africa",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -25.704975,
+    "LONGITUDE": 28.227483,
+    "NAME": "Pretoria",
+    "MEGANAME": "Pretoria",
+    "ADM0NAME": "South Africa",
+    "ADM1NAME": "Gauteng",
+    "SOV0NAME": "South Africa",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -9.464708,
+    "LONGITUDE": 147.192504,
+    "NAME": "Port Moresby",
+    "MEGANAME": null,
+    "ADM0NAME": "Papua New Guinea",
+    "ADM1NAME": "Central",
+    "SOV0NAME": "Papua New Guinea",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -9.437994,
+    "LONGITUDE": 159.949766,
+    "NAME": "Honiara",
+    "MEGANAME": null,
+    "ADM0NAME": "Solomon Islands",
+    "ADM1NAME": "Guadalcanal",
+    "SOV0NAME": "Solomon Islands",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 8.969963,
+    "LONGITUDE": -79.534983,
+    "NAME": "Panama City",
+    "MEGANAME": "Ciudad de Panam",
+    "ADM0NAME": "Panama",
+    "ADM1NAME": "Panama",
+    "SOV0NAME": "Panama",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 34.025307,
+    "LONGITUDE": -6.836408,
+    "NAME": "Rabat",
+    "MEGANAME": "Rabat",
+    "ADM0NAME": "Morocco",
+    "ADM1NAME": "Rabat - Sal\u00e9 - Zemmour - Zaer",
+    "SOV0NAME": "Morocco",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 47.005024,
+    "LONGITUDE": 28.857711,
+    "NAME": "Chi\u0219in\u0103u",
+    "MEGANAME": null,
+    "ADM0NAME": "Moldova",
+    "ADM1NAME": "Chisinau",
+    "SOV0NAME": "Moldova",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -25.953332,
+    "LONGITUDE": 32.587217,
+    "NAME": "Maputo",
+    "MEGANAME": "Maputo",
+    "ADM0NAME": "Mozambique",
+    "ADM1NAME": "Maputo",
+    "SOV0NAME": "Mozambique",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 2.068627,
+    "LONGITUDE": 45.364732,
+    "NAME": "Mogadishu",
+    "MEGANAME": "Muqdisho",
+    "ADM0NAME": "Somalia",
+    "ADM1NAME": "Banaadir",
+    "SOV0NAME": "Somalia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 23.613325,
+    "LONGITUDE": 58.593312,
+    "NAME": "Muscat",
+    "MEGANAME": null,
+    "ADM0NAME": "Oman",
+    "ADM1NAME": "Muscat",
+    "SOV0NAME": "Oman",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 6.931966,
+    "LONGITUDE": 79.857751,
+    "NAME": "Colombo",
+    "MEGANAME": null,
+    "ADM0NAME": "Sri Lanka",
+    "ADM1NAME": "Colombo",
+    "SOV0NAME": "Sri Lanka",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 47.918619,
+    "LONGITUDE": 106.91467,
+    "NAME": "Ulaanbaatar",
+    "MEGANAME": "Ulaanbaatar",
+    "ADM0NAME": "Mongolia",
+    "ADM1NAME": "Ulaanbaatar",
+    "SOV0NAME": "Mongolia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -22.570006,
+    "LONGITUDE": 17.083546,
+    "NAME": "Windhoek",
+    "MEGANAME": null,
+    "ADM0NAME": "Namibia",
+    "ADM1NAME": "Khomas",
+    "SOV0NAME": "Namibia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 8.471957,
+    "LONGITUDE": -13.236162,
+    "NAME": "Freetown",
+    "MEGANAME": "Freetown",
+    "ADM0NAME": "Sierra Leone",
+    "ADM1NAME": "Western",
+    "SOV0NAME": "Sierra Leone",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 12.154962,
+    "LONGITUDE": -86.270438,
+    "NAME": "Managua",
+    "MEGANAME": "Managua",
+    "ADM0NAME": "Nicaragua",
+    "ADM1NAME": "Managua",
+    "SOV0NAME": "Nicaragua",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -25.294457,
+    "LONGITUDE": -57.643451,
+    "NAME": "Asunci\u00f3n",
+    "MEGANAME": "Asuncian",
+    "ADM0NAME": "Paraguay",
+    "ADM1NAME": "Asunci\u00f3n",
+    "SOV0NAME": "Paraguay",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 38.560035,
+    "LONGITUDE": 68.773879,
+    "NAME": "Dushanbe",
+    "MEGANAME": null,
+    "ADM0NAME": "Tajikistan",
+    "ADM1NAME": "Tadzhikistan Territories",
+    "SOV0NAME": "Tajikistan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -34.856096,
+    "LONGITUDE": -56.172998,
+    "NAME": "Montevideo",
+    "MEGANAME": "Montevideo",
+    "ADM0NAME": "Uruguay",
+    "ADM1NAME": "Montevideo",
+    "SOV0NAME": "Uruguay",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 6.133883,
+    "LONGITUDE": 1.220811,
+    "NAME": "Lom\u00e9",
+    "MEGANAME": "Lomi",
+    "ADM0NAME": "Togo",
+    "ADM1NAME": "Maritime",
+    "SOV0NAME": "Togo",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 36.802778,
+    "LONGITUDE": 10.179678,
+    "NAME": "Tunis",
+    "MEGANAME": null,
+    "ADM0NAME": "Tunisia",
+    "ADM1NAME": "Tunis",
+    "SOV0NAME": "Tunisia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 24.466684,
+    "LONGITUDE": 54.366593,
+    "NAME": "Abu Dhabi",
+    "MEGANAME": null,
+    "ADM0NAME": "United Arab Emirates",
+    "ADM1NAME": "Abu Dhabi",
+    "SOV0NAME": "United Arab Emirates",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 37.949995,
+    "LONGITUDE": 58.383299,
+    "NAME": "Ashgabat",
+    "MEGANAME": null,
+    "ADM0NAME": "Turkmenistan",
+    "ADM1NAME": "Ahal",
+    "SOV0NAME": "Turkmenistan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -15.414698,
+    "LONGITUDE": 28.281382,
+    "NAME": "Lusaka",
+    "MEGANAME": "Lusaka",
+    "ADM0NAME": "Zambia",
+    "ADM1NAME": "Lusaka",
+    "SOV0NAME": "Zambia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -17.815844,
+    "LONGITUDE": 31.042764,
+    "NAME": "Harare",
+    "MEGANAME": "Harare",
+    "ADM0NAME": "Zimbabwe",
+    "ADM1NAME": "Harare",
+    "SOV0NAME": "Zimbabwe",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 9.085279,
+    "LONGITUDE": 7.531382,
+    "NAME": "Abuja",
+    "MEGANAME": "Abuja",
+    "ADM0NAME": "Nigeria",
+    "ADM1NAME": "Federal Capital Territory",
+    "SOV0NAME": "Nigeria",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -8.559388,
+    "LONGITUDE": 125.579456,
+    "NAME": "Dili",
+    "MEGANAME": null,
+    "ADM0NAME": "East Timor",
+    "ADM1NAME": "Dili",
+    "SOV0NAME": "East Timor",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 14.103991,
+    "LONGITUDE": -87.219475,
+    "NAME": "Tegucigalpa",
+    "MEGANAME": "Tegucigalpa",
+    "ADM0NAME": "Honduras",
+    "ADM1NAME": "Francisco Moraz\u00e1n",
+    "SOV0NAME": "Honduras",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 6.801974,
+    "LONGITUDE": -58.167029,
+    "NAME": "Georgetown",
+    "MEGANAME": null,
+    "ADM0NAME": "Guyana",
+    "ADM1NAME": "East Berbice-Corentyne",
+    "SOV0NAME": "Guyana",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 64.150024,
+    "LONGITUDE": -21.950015,
+    "NAME": "Reykjav\u00edk",
+    "MEGANAME": null,
+    "ADM0NAME": "Iceland",
+    "ADM1NAME": "Su\u00f0urnes",
+    "SOV0NAME": "Iceland",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 18.542971,
+    "LONGITUDE": -72.33798,
+    "NAME": "Port-au-Prince",
+    "MEGANAME": "Port-au-Prince",
+    "ADM0NAME": "Haiti",
+    "ADM1NAME": "Ouest",
+    "SOV0NAME": "Haiti",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 0.318605,
+    "LONGITUDE": 32.581378,
+    "NAME": "Kampala",
+    "MEGANAME": "Kampala",
+    "ADM0NAME": "Uganda",
+    "ADM1NAME": "Kampala",
+    "SOV0NAME": "Uganda",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 40.397218,
+    "LONGITUDE": 49.860271,
+    "NAME": "Baku",
+    "MEGANAME": "Baku",
+    "ADM0NAME": "Azerbaijan",
+    "ADM1NAME": "Baki",
+    "SOV0NAME": "Azerbaijan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 13.518652,
+    "LONGITUDE": 2.11471,
+    "NAME": "Niamey",
+    "MEGANAME": "Niamey",
+    "ADM0NAME": "Niger",
+    "ADM1NAME": "Niamey",
+    "SOV0NAME": "Niger",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -17.73335,
+    "LONGITUDE": 168.316641,
+    "NAME": "Port Vila",
+    "MEGANAME": null,
+    "ADM0NAME": "Vanuatu",
+    "ADM1NAME": "Shefa",
+    "SOV0NAME": "Vanuatu",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 11.865024,
+    "LONGITUDE": -15.598361,
+    "NAME": "Bissau",
+    "MEGANAME": null,
+    "ADM0NAME": "Guinea Bissau",
+    "ADM1NAME": "Bissau",
+    "SOV0NAME": "Guinea Bissau",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 5.83503,
+    "LONGITUDE": -55.167031,
+    "NAME": "Paramaribo",
+    "MEGANAME": null,
+    "ADM0NAME": "Suriname",
+    "ADM1NAME": "Paramaribo",
+    "SOV0NAME": "Suriname",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 54.683366,
+    "LONGITUDE": 25.316635,
+    "NAME": "Vilnius",
+    "MEGANAME": null,
+    "ADM0NAME": "Lithuania",
+    "ADM1NAME": "Vilniaus",
+    "SOV0NAME": "Lithuania",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 33.873921,
+    "LONGITUDE": 35.507762,
+    "NAME": "Beirut",
+    "MEGANAME": "Bayrut",
+    "ADM0NAME": "Lebanon",
+    "ADM1NAME": "Beirut",
+    "SOV0NAME": "Lebanon",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 41.726956,
+    "LONGITUDE": 44.78885,
+    "NAME": "Tbilisi",
+    "MEGANAME": "Tbilisi",
+    "ADM0NAME": "Georgia",
+    "ADM1NAME": "Tbilisi",
+    "SOV0NAME": "Georgia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 51.181125,
+    "LONGITUDE": 71.427774,
+    "NAME": "Nur-Sultan",
+    "MEGANAME": null,
+    "ADM0NAME": "Kazakhstan",
+    "ADM1NAME": "Aqmola",
+    "SOV0NAME": "Kazakhstan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 17.966693,
+    "LONGITUDE": 102.59998,
+    "NAME": "Vientiane",
+    "MEGANAME": null,
+    "ADM0NAME": "Laos",
+    "ADM1NAME": "Vientiane [prefecture]",
+    "SOV0NAME": "Laos",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 9.533469,
+    "LONGITUDE": -13.682181,
+    "NAME": "Conakry",
+    "MEGANAME": "Conakry",
+    "ADM0NAME": "Guinea",
+    "ADM1NAME": "Conakry",
+    "SOV0NAME": "Guinea",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 6.818381,
+    "LONGITUDE": -5.275503,
+    "NAME": "Yamoussoukro",
+    "MEGANAME": null,
+    "ADM0NAME": "Ivory Coast",
+    "ADM1NAME": "Lacs",
+    "SOV0NAME": "Ivory Coast",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 45.418643,
+    "LONGITUDE": -75.701961,
+    "NAME": "Ottawa",
+    "MEGANAME": "Ottawa-Gatineau",
+    "ADM0NAME": "Canada",
+    "ADM1NAME": "Ontario",
+    "SOV0NAME": "Canada",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 44.820591,
+    "LONGITUDE": 20.466045,
+    "NAME": "Belgrade",
+    "MEGANAME": "Beograd",
+    "ADM0NAME": "Serbia",
+    "ADM1NAME": "Grad Beograd",
+    "SOV0NAME": "Republic of Serbia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 4.883331,
+    "LONGITUDE": 114.933284,
+    "NAME": "Bandar Seri Begawan",
+    "MEGANAME": null,
+    "ADM0NAME": "Brunei",
+    "ADM1NAME": "Brunei and Muara",
+    "SOV0NAME": "Brunei",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -19.040971,
+    "LONGITUDE": -65.259516,
+    "NAME": "Sucre",
+    "MEGANAME": null,
+    "ADM0NAME": "Bolivia",
+    "ADM1NAME": "Chuquisaca",
+    "SOV0NAME": "Bolivia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 17.252034,
+    "LONGITUDE": -88.767073,
+    "NAME": "Belmopan",
+    "MEGANAME": null,
+    "ADM0NAME": "Belize",
+    "ADM1NAME": "Cayo",
+    "SOV0NAME": "Belize",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 4.366644,
+    "LONGITUDE": 18.558288,
+    "NAME": "Bangui",
+    "MEGANAME": null,
+    "ADM0NAME": "Central African Republic",
+    "ADM1NAME": "Bangui",
+    "SOV0NAME": "Central African Republic",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 3.868647,
+    "LONGITUDE": 11.514705,
+    "NAME": "Yaound\u00e9",
+    "MEGANAME": "Yaound",
+    "ADM0NAME": "Cameroon",
+    "ADM1NAME": "Centre",
+    "SOV0NAME": "Cameroon",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 41.327541,
+    "LONGITUDE": 19.818883,
+    "NAME": "Tirana",
+    "MEGANAME": null,
+    "ADM0NAME": "Albania",
+    "ADM1NAME": "Durr\u00ebs",
+    "SOV0NAME": "Albania",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 31.951971,
+    "LONGITUDE": 35.931354,
+    "NAME": "Amman",
+    "MEGANAME": "Amman",
+    "ADM0NAME": "Jordan",
+    "ADM1NAME": "Amman",
+    "SOV0NAME": "Jordan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 12.651961,
+    "LONGITUDE": -8.001985,
+    "NAME": "Bamako",
+    "MEGANAME": "Bamako",
+    "ADM0NAME": "Mali",
+    "ADM1NAME": "Bamako",
+    "SOV0NAME": "Mali",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 18.086427,
+    "LONGITUDE": -15.97534,
+    "NAME": "Nouakchott",
+    "MEGANAME": null,
+    "ADM0NAME": "Mauritania",
+    "ADM1NAME": "Nouakchott",
+    "SOV0NAME": "Mauritania",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -4.25724,
+    "LONGITUDE": 15.282744,
+    "NAME": "Brazzaville",
+    "MEGANAME": "Brazzaville",
+    "ADM0NAME": "Congo (Brazzaville)",
+    "ADM1NAME": "Pool",
+    "SOV0NAME": "Congo (Brazzaville)",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -18.133016,
+    "LONGITUDE": 178.441707,
+    "NAME": "Suva",
+    "MEGANAME": null,
+    "ADM0NAME": "Fiji",
+    "ADM1NAME": "Central",
+    "SOV0NAME": "Fiji",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 56.950024,
+    "LONGITUDE": 24.099965,
+    "NAME": "Riga",
+    "MEGANAME": null,
+    "ADM0NAME": "Latvia",
+    "ADM1NAME": "Riga",
+    "SOV0NAME": "Latvia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -33.045819,
+    "LONGITUDE": -71.62296,
+    "NAME": "Valpara\u00edso",
+    "MEGANAME": "Valpara so",
+    "ADM0NAME": "Chile",
+    "ADM1NAME": "Valpara\u00edso",
+    "SOV0NAME": "Chile",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -29.316674,
+    "LONGITUDE": 27.483273,
+    "NAME": "Maseru",
+    "MEGANAME": null,
+    "ADM0NAME": "Lesotho",
+    "ADM1NAME": "Maseru",
+    "SOV0NAME": "Lesotho",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -18.914692,
+    "LONGITUDE": 47.514678,
+    "NAME": "Antananarivo",
+    "MEGANAME": "Antananarivo",
+    "ADM0NAME": "Madagascar",
+    "ADM1NAME": "Antananarivo",
+    "SOV0NAME": "Madagascar",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -0.213042,
+    "LONGITUDE": -78.501997,
+    "NAME": "Quito",
+    "MEGANAME": "Quito",
+    "ADM0NAME": "Ecuador",
+    "ADM1NAME": "Pichincha",
+    "SOV0NAME": "Ecuador",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 9.936958,
+    "LONGITUDE": -84.085997,
+    "NAME": "San Jos\u00e9",
+    "MEGANAME": "San Josi",
+    "ADM0NAME": "Costa Rica",
+    "ADM1NAME": "San Jos\u00e9",
+    "SOV0NAME": "Costa Rica",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 13.711948,
+    "LONGITUDE": -89.204987,
+    "NAME": "San Salvador",
+    "MEGANAME": "San Salvador",
+    "ADM0NAME": "El Salvador",
+    "ADM1NAME": "San Salvador",
+    "SOV0NAME": "El Salvador",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 17.977077,
+    "LONGITUDE": -76.767434,
+    "NAME": "Kingston",
+    "MEGANAME": null,
+    "ADM0NAME": "Jamaica",
+    "ADM1NAME": "Kingston",
+    "SOV0NAME": "Jamaica",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 42.875025,
+    "LONGITUDE": 74.583258,
+    "NAME": "Bishkek",
+    "MEGANAME": "Bishkek",
+    "ADM0NAME": "Kyrgyzstan",
+    "ADM1NAME": "Bishkek",
+    "SOV0NAME": "Kyrgyzstan",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 3.750015,
+    "LONGITUDE": 8.783278,
+    "NAME": "Malabo",
+    "MEGANAME": null,
+    "ADM0NAME": "Equatorial Guinea",
+    "ADM1NAME": "Bioko Norte",
+    "SOV0NAME": "Equatorial Guinea",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 12.115042,
+    "LONGITUDE": 15.047203,
+    "NAME": "N'Djamena",
+    "MEGANAME": "N'Djam-na",
+    "ADM0NAME": "Chad",
+    "ADM1NAME": "Hadjer-Lamis",
+    "SOV0NAME": "Chad",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 14.623081,
+    "LONGITUDE": -90.528911,
+    "NAME": "Guatemala City",
+    "MEGANAME": "Ciudad de Guatemala (Guatemala City)",
+    "ADM0NAME": "Guatemala",
+    "ADM1NAME": "Guatemala",
+    "SOV0NAME": "Guatemala",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": -13.983295,
+    "LONGITUDE": 33.783302,
+    "NAME": "Lilongwe",
+    "MEGANAME": null,
+    "ADM0NAME": "Malawi",
+    "ADM1NAME": "Lilongwe",
+    "SOV0NAME": "Malawi",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 0.385389,
+    "LONGITUDE": 9.457965,
+    "NAME": "Libreville",
+    "MEGANAME": null,
+    "ADM0NAME": "Gabon",
+    "ADM1NAME": "Estuaire",
+    "SOV0NAME": "Gabon",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 45.800007,
+    "LONGITUDE": 15.999995,
+    "NAME": "Zagreb",
+    "MEGANAME": null,
+    "ADM0NAME": "Croatia",
+    "ADM1NAME": "Grad Zagreb",
+    "SOV0NAME": "Croatia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 15.333339,
+    "LONGITUDE": 38.933324,
+    "NAME": "Asmara",
+    "MEGANAME": null,
+    "ADM0NAME": "Eritrea",
+    "ADM1NAME": "Anseba",
+    "SOV0NAME": "Eritrea",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 59.433877,
+    "LONGITUDE": 24.728041,
+    "NAME": "Tallinn",
+    "MEGANAME": null,
+    "ADM0NAME": "Estonia",
+    "ADM1NAME": "Harju",
+    "SOV0NAME": "Estonia",
+    "SCALERANK": 3
+  },
+  {
+    "LATITUDE": 46.916683,
+    "LONGITUDE": 7.466976,
+    "NAME": "Bern",
+    "MEGANAME": null,
+    "ADM0NAME": "Switzerland",
+    "ADM1NAME": "Bern",
+    "SOV0NAME": "Switzerland",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": -6.183306,
+    "LONGITUDE": 35.750004,
+    "NAME": "Dodoma",
+    "MEGANAME": null,
+    "ADM0NAME": "Tanzania",
+    "ADM1NAME": "Dodoma",
+    "SOV0NAME": "United Republic of Tanzania",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 16.429991,
+    "LONGITUDE": 120.569943,
+    "NAME": "Baguio",
+    "MEGANAME": null,
+    "ADM0NAME": "Philippines",
+    "ADM1NAME": "Benguet",
+    "SOV0NAME": "Philippines",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 6.900004,
+    "LONGITUDE": 79.949993,
+    "NAME": "Sri Jayawardenepura Kotte",
+    "MEGANAME": null,
+    "ADM0NAME": "Sri Lanka",
+    "ADM1NAME": "Colombo",
+    "SOV0NAME": "Sri Lanka",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 42.465973,
+    "LONGITUDE": 19.266307,
+    "NAME": "Podgorica",
+    "MEGANAME": null,
+    "ADM0NAME": "Montenegro",
+    "ADM1NAME": "Podgorica",
+    "SOV0NAME": "Montenegro",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 25.286556,
+    "LONGITUDE": 51.532968,
+    "NAME": "Doha",
+    "MEGANAME": null,
+    "ADM0NAME": "Qatar",
+    "ADM1NAME": "Ad Dawhah",
+    "SOV0NAME": "Qatar",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 46.055288,
+    "LONGITUDE": 14.514969,
+    "NAME": "Ljubljana",
+    "MEGANAME": null,
+    "ADM0NAME": "Slovenia",
+    "ADM1NAME": "Osrednjeslovenska",
+    "SOV0NAME": "Slovenia",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 52.080037,
+    "LONGITUDE": 4.269961,
+    "NAME": "The Hague",
+    "MEGANAME": null,
+    "ADM0NAME": "Netherlands",
+    "ADM1NAME": "Zuid-Holland",
+    "SOV0NAME": "Kingdom of the Netherlands",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 4.829975,
+    "LONGITUDE": 31.580026,
+    "NAME": "Juba",
+    "MEGANAME": null,
+    "ADM0NAME": "South Sudan",
+    "ADM1NAME": "Central Equatoria",
+    "SOV0NAME": "South Sudan",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": -26.316651,
+    "LONGITUDE": 31.133335,
+    "NAME": "Mbabane",
+    "MEGANAME": null,
+    "ADM0NAME": "eSwatini",
+    "ADM1NAME": "Hhohho",
+    "SOV0NAME": "eSwatini",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": -1.951644,
+    "LONGITUDE": 30.058586,
+    "NAME": "Kigali",
+    "MEGANAME": "Kigali",
+    "ADM0NAME": "Rwanda",
+    "ADM1NAME": "Kigali City",
+    "SOV0NAME": "Rwanda",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 10.651997,
+    "LONGITUDE": -61.517031,
+    "NAME": "Port-of-Spain",
+    "MEGANAME": null,
+    "ADM0NAME": "Trinidad and Tobago",
+    "ADM1NAME": "Port of Spain",
+    "SOV0NAME": "Trinidad and Tobago",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 27.149982,
+    "LONGITUDE": -13.200006,
+    "NAME": "Laayoune",
+    "MEGANAME": null,
+    "ADM0NAME": "Morocco",
+    "ADM1NAME": "La\u00e2youne - Boujdour - Sakia El Hamra",
+    "SOV0NAME": "Morocco",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 48.150018,
+    "LONGITUDE": 17.116981,
+    "NAME": "Bratislava",
+    "MEGANAME": null,
+    "ADM0NAME": "Slovakia",
+    "ADM1NAME": "Bratislavsk\u00fd",
+    "SOV0NAME": "Slovakia",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 42.66671,
+    "LONGITUDE": 21.165984,
+    "NAME": "Pristina",
+    "MEGANAME": null,
+    "ADM0NAME": "Kosovo",
+    "ADM1NAME": "Pristina",
+    "SOV0NAME": "Kosovo",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 17.302031,
+    "LONGITUDE": -62.717009,
+    "NAME": "Basseterre",
+    "MEGANAME": null,
+    "ADM0NAME": "Saint Kitts and Nevis",
+    "ADM1NAME": null,
+    "SOV0NAME": "Saint Kitts and Nevis",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 11.595015,
+    "LONGITUDE": 43.148002,
+    "NAME": "Djibouti",
+    "MEGANAME": null,
+    "ADM0NAME": "Djibouti",
+    "ADM1NAME": "Djibouti",
+    "SOV0NAME": "Djibouti",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 15.301016,
+    "LONGITUDE": -61.387013,
+    "NAME": "Roseau",
+    "MEGANAME": null,
+    "ADM0NAME": "Dominica",
+    "ADM1NAME": "Saint George",
+    "SOV0NAME": "Dominica",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 17.118037,
+    "LONGITUDE": -61.850034,
+    "NAME": "Saint John's",
+    "MEGANAME": null,
+    "ADM0NAME": "Antigua and Barbuda",
+    "ADM1NAME": null,
+    "SOV0NAME": "Antigua and Barbuda",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 26.236136,
+    "LONGITUDE": 50.583052,
+    "NAME": "Manama",
+    "MEGANAME": null,
+    "ADM0NAME": "Bahrain",
+    "ADM1NAME": null,
+    "SOV0NAME": "Bahrain",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 12.052633,
+    "LONGITUDE": -61.741643,
+    "NAME": "Saint George's",
+    "MEGANAME": null,
+    "ADM0NAME": "Grenada",
+    "ADM1NAME": null,
+    "SOV0NAME": "Grenada",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": -20.166639,
+    "LONGITUDE": 57.499994,
+    "NAME": "Port Louis",
+    "MEGANAME": null,
+    "ADM0NAME": "Mauritius",
+    "ADM1NAME": null,
+    "SOV0NAME": "Mauritius",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 13.148279,
+    "LONGITUDE": -61.212062,
+    "NAME": "Kingstown",
+    "MEGANAME": null,
+    "ADM0NAME": "Saint Vincent and the Grenadines",
+    "ADM1NAME": null,
+    "SOV0NAME": "Saint Vincent and the Grenadines",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 14.001974,
+    "LONGITUDE": -61.000008,
+    "NAME": "Castries",
+    "MEGANAME": null,
+    "ADM0NAME": "Saint Lucia",
+    "ADM1NAME": null,
+    "SOV0NAME": "Saint Lucia",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 6.483311,
+    "LONGITUDE": 2.616626,
+    "NAME": "Porto-Novo",
+    "MEGANAME": null,
+    "ADM0NAME": "Benin",
+    "ADM1NAME": "Ou\u00e9m\u00e9",
+    "SOV0NAME": "Benin",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 13.102003,
+    "LONGITUDE": -59.616527,
+    "NAME": "Bridgetown",
+    "MEGANAME": null,
+    "ADM0NAME": "Barbados",
+    "ADM1NAME": "Saint Michael",
+    "SOV0NAME": "Barbados",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 42.000006,
+    "LONGITUDE": 21.433462,
+    "NAME": "Skopje",
+    "MEGANAME": null,
+    "ADM0NAME": "North Macedonia",
+    "ADM1NAME": "Centar",
+    "SOV0NAME": "North Macedonia",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 13.453877,
+    "LONGITUDE": -16.591702,
+    "NAME": "Banjul",
+    "MEGANAME": null,
+    "ADM0NAME": "The Gambia",
+    "ADM1NAME": "Banjul",
+    "SOV0NAME": "Gambia, The",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 35.031938,
+    "LONGITUDE": 135.748052,
+    "NAME": "Kyoto",
+    "MEGANAME": "Kyoto",
+    "ADM0NAME": "Japan",
+    "ADM1NAME": "Kyoto",
+    "SOV0NAME": "Japan",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 2.91402,
+    "LONGITUDE": 101.701947,
+    "NAME": "Putrajaya",
+    "MEGANAME": null,
+    "ADM0NAME": "Malaysia",
+    "ADM1NAME": "Selangor",
+    "SOV0NAME": "Malaysia",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": -3.376087,
+    "LONGITUDE": 29.360006,
+    "NAME": "Bujumbura",
+    "MEGANAME": null,
+    "ADM0NAME": "Burundi",
+    "ADM1NAME": "Bujumbura Mairie",
+    "SOV0NAME": "Burundi",
+    "SCALERANK": 4
+  },
+  {
+    "LATITUDE": 7.103004,
+    "LONGITUDE": 171.38,
+    "NAME": "Majuro",
+    "MEGANAME": null,
+    "ADM0NAME": "Marshall Islands",
+    "ADM1NAME": null,
+    "SOV0NAME": "Marshall Islands",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": -26.466668,
+    "LONGITUDE": 31.199997,
+    "NAME": "Lobamba",
+    "MEGANAME": null,
+    "ADM0NAME": "eSwatini",
+    "ADM1NAME": "Manzini",
+    "SOV0NAME": "eSwatini",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 49.61166,
+    "LONGITUDE": 6.130003,
+    "NAME": "Luxembourg",
+    "MEGANAME": null,
+    "ADM0NAME": "Luxembourg",
+    "ADM1NAME": "Luxembourg",
+    "SOV0NAME": "Luxembourg",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 6.916644,
+    "LONGITUDE": 158.149974,
+    "NAME": "Palikir",
+    "MEGANAME": null,
+    "ADM0NAME": "Federated States of Micronesia",
+    "ADM1NAME": null,
+    "SOV0NAME": "Federated States of Micronesia",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": -8.516652,
+    "LONGITUDE": 179.216647,
+    "NAME": "Funafuti",
+    "MEGANAME": null,
+    "ADM0NAME": "Tuvalu",
+    "ADM1NAME": null,
+    "SOV0NAME": "Tuvalu",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 42.500001,
+    "LONGITUDE": 1.516486,
+    "NAME": "Andorra",
+    "MEGANAME": null,
+    "ADM0NAME": "Andorra",
+    "ADM1NAME": null,
+    "SOV0NAME": "Andorra",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 26.119167,
+    "LONGITUDE": -9.652522,
+    "NAME": "Bir Lehlou",
+    "MEGANAME": null,
+    "ADM0NAME": "Western Sahara",
+    "ADM1NAME": null,
+    "SOV0NAME": "Western Sahara",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 43.739646,
+    "LONGITUDE": 7.406913,
+    "NAME": "Monaco",
+    "MEGANAME": null,
+    "ADM0NAME": "Monaco",
+    "ADM1NAME": null,
+    "SOV0NAME": "Monaco",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 1.338188,
+    "LONGITUDE": 173.017571,
+    "NAME": "Tarawa",
+    "MEGANAME": null,
+    "ADM0NAME": "Kiribati",
+    "ADM1NAME": null,
+    "SOV0NAME": "Kiribati",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": -11.704158,
+    "LONGITUDE": 43.240244,
+    "NAME": "Moroni",
+    "MEGANAME": null,
+    "ADM0NAME": "Comoros",
+    "ADM1NAME": null,
+    "SOV0NAME": "Comoros",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 7.487396,
+    "LONGITUDE": 134.626549,
+    "NAME": "Melekeok",
+    "MEGANAME": null,
+    "ADM0NAME": "Palau",
+    "ADM1NAME": null,
+    "SOV0NAME": "Palau",
+    "SCALERANK": 6
+  },
+  {
+    "LATITUDE": 47.133724,
+    "LONGITUDE": 9.51667,
+    "NAME": "Vaduz",
+    "MEGANAME": null,
+    "ADM0NAME": "Liechtenstein",
+    "ADM1NAME": null,
+    "SOV0NAME": "Liechtenstein",
+    "SCALERANK": 7
+  },
+  {
+    "LATITUDE": 43.936096,
+    "LONGITUDE": 12.44177,
+    "NAME": "San Marino",
+    "MEGANAME": null,
+    "ADM0NAME": "San Marino",
+    "ADM1NAME": null,
+    "SOV0NAME": "San Marino",
+    "SCALERANK": 7
+  },
+  {
+    "LATITUDE": 41.903282,
+    "LONGITUDE": 12.453387,
+    "NAME": "Vatican City",
+    "MEGANAME": null,
+    "ADM0NAME": "Vatican",
+    "ADM1NAME": "Lazio",
+    "SOV0NAME": "Vatican",
+    "SCALERANK": 8
+  }
+]

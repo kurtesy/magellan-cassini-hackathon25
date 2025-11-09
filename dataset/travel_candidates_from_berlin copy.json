@@ -1,0 +1,2675 @@
+[
+    {
+        "carbon_footprint_kg": {
+            "car": 0.07,
+            "flight": 0.1,
+            "train": 0.01
+        },
+        "country": "Germany",
+        "destination": "Berlin",
+        "distance_km": 0.42,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 47.71,
+            "flight": 70.16,
+            "train": 9.82
+        },
+        "country": "Czechia",
+        "destination": "Prague",
+        "distance_km": 280.64,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 60.46,
+            "flight": 88.91,
+            "train": 12.45
+        },
+        "country": "Denmark",
+        "destination": "K\u00f8benhavn",
+        "distance_km": 355.65,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 87.77,
+            "flight": 129.07,
+            "train": 18.07
+        },
+        "country": "Poland",
+        "destination": "Warsaw",
+        "distance_km": 516.28,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 89.09,
+            "flight": 131.02,
+            "train": 18.34
+        },
+        "country": "Austria",
+        "destination": "Vienna",
+        "distance_km": 524.07,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 93.97,
+            "flight": 138.18,
+            "train": 19.35
+        },
+        "country": "Slovakia",
+        "destination": "Bratislava",
+        "distance_km": 552.74,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 97.78,
+            "flight": 143.8,
+            "train": 20.13
+        },
+        "country": "Netherlands",
+        "destination": "Amsterdam",
+        "distance_km": 575.19,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 102.3,
+            "flight": 150.45,
+            "train": 21.06
+        },
+        "country": "Luxembourg",
+        "destination": "Luxembourg",
+        "distance_km": 601.78,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 105.8,
+            "flight": 155.58,
+            "train": 21.78
+        },
+        "country": "Netherlands",
+        "destination": "The Hague",
+        "distance_km": 622.34,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 110.88,
+            "flight": 163.06,
+            "train": 22.83
+        },
+        "country": "Belgium",
+        "destination": "Brussels",
+        "distance_km": 652.24,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 112.25,
+            "flight": 165.07,
+            "train": 23.11
+        },
+        "country": "Liechtenstein",
+        "destination": "Vaduz",
+        "distance_km": 660.3,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 117.23,
+            "flight": 172.4,
+            "train": 24.14
+        },
+        "country": "Hungary",
+        "destination": "Budapest",
+        "distance_km": 689.59,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 122.97,
+            "flight": 180.84,
+            "train": 25.32
+        },
+        "country": "Slovenia",
+        "destination": "Ljubljana",
+        "distance_km": 723.35,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 128.27,
+            "flight": 188.63,
+            "train": 26.41
+        },
+        "country": "Switzerland",
+        "destination": "Bern",
+        "distance_km": 754.52,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 131.01,
+            "flight": 192.66,
+            "train": 26.97
+        },
+        "country": "Croatia",
+        "destination": "Zagreb",
+        "distance_km": 770.64,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 138.31,
+            "flight": 203.4,
+            "train": 28.48
+        },
+        "country": "Sweden",
+        "destination": "Stockholm",
+        "distance_km": 813.61,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 139.59,
+            "flight": 205.27,
+            "train": 28.74
+        },
+        "country": "Lithuania",
+        "destination": "Vilnius",
+        "distance_km": 821.1,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 142.58,
+            "flight": 209.67,
+            "train": 29.35
+        },
+        "country": "Norway",
+        "destination": "Oslo",
+        "distance_km": 838.7,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 143.44,
+            "flight": 210.95,
+            "train": 29.53
+        },
+        "country": "Latvia",
+        "destination": "Riga",
+        "distance_km": 843.78,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 148.89,
+            "flight": 218.95,
+            "train": 30.65
+        },
+        "country": "Switzerland",
+        "destination": "Geneva",
+        "distance_km": 875.82,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 149.22,
+            "flight": 219.44,
+            "train": 30.72
+        },
+        "country": "France",
+        "destination": "Paris",
+        "distance_km": 877.74,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 158.23,
+            "flight": 232.69,
+            "train": 32.58
+        },
+        "country": "United Kingdom",
+        "destination": "London",
+        "distance_km": 930.74,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 162.18,
+            "flight": 238.5,
+            "train": 33.39
+        },
+        "country": "Belarus",
+        "destination": "Minsk",
+        "distance_km": 954.01,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 162.71,
+            "flight": 239.28,
+            "train": 33.5
+        },
+        "country": "San Marino",
+        "destination": "San Marino",
+        "distance_km": 957.1,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 170.0,
+            "flight": 250.0,
+            "train": 35.0
+        },
+        "country": "Serbia",
+        "destination": "Belgrade",
+        "distance_km": 1000.02,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 175.4,
+            "flight": 257.95,
+            "train": 36.11
+        },
+        "country": "Bosnia and Herzegovina",
+        "destination": "Sarajevo",
+        "distance_km": 1031.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 176.84,
+            "flight": 260.06,
+            "train": 36.41
+        },
+        "country": "Estonia",
+        "destination": "Tallinn",
+        "distance_km": 1040.23,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 182.24,
+            "flight": 267.99,
+            "train": 37.52
+        },
+        "country": "Monaco",
+        "destination": "Monaco",
+        "distance_km": 1071.97,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 188.0,
+            "flight": 276.46,
+            "train": 38.7
+        },
+        "country": "Finland",
+        "destination": "Helsinki",
+        "distance_km": 1105.86,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 201.05,
+            "flight": 295.67,
+            "train": 41.39
+        },
+        "country": "Vatican",
+        "destination": "Vatican City",
+        "distance_km": 1182.66,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 201.13,
+            "flight": 295.78,
+            "train": 41.41
+        },
+        "country": "Italy",
+        "destination": "Rome",
+        "distance_km": 1183.14,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 204.12,
+            "flight": 300.18,
+            "train": 42.03
+        },
+        "country": "Montenegro",
+        "destination": "Podgorica",
+        "distance_km": 1200.71,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 204.8,
+            "flight": 301.18,
+            "train": 42.16
+        },
+        "country": "Ukraine",
+        "destination": "Kyiv",
+        "distance_km": 1204.7,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 210.65,
+            "flight": 309.78,
+            "train": 43.37
+        },
+        "country": "Kosovo",
+        "destination": "Pristina",
+        "distance_km": 1239.13,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 215.0,
+            "flight": 316.18,
+            "train": 44.26
+        },
+        "country": "Moldova",
+        "destination": "Chi\u0219in\u0103u",
+        "distance_km": 1264.71,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 220.03,
+            "flight": 323.58,
+            "train": 45.3
+        },
+        "country": "Romania",
+        "destination": "Bucharest",
+        "distance_km": 1294.31,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 223.66,
+            "flight": 328.91,
+            "train": 46.05
+        },
+        "country": "North Macedonia",
+        "destination": "Skopje",
+        "distance_km": 1315.64,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 223.75,
+            "flight": 329.04,
+            "train": 46.07
+        },
+        "country": "Ireland",
+        "destination": "Dublin",
+        "distance_km": 1316.15,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 224.34,
+            "flight": 329.91,
+            "train": 46.19
+        },
+        "country": "Bulgaria",
+        "destination": "Sofia",
+        "distance_km": 1319.65,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 227.0,
+            "flight": 333.83,
+            "train": 46.74
+        },
+        "country": "Albania",
+        "destination": "Tirana",
+        "distance_km": 1335.3,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 242.04,
+            "flight": 355.95,
+            "train": 49.83
+        },
+        "country": "Andorra",
+        "destination": "Andorra",
+        "distance_km": 1423.79,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 273.51,
+            "flight": 402.23,
+            "train": 56.31
+        },
+        "country": "Russia",
+        "destination": "Moscow",
+        "distance_km": 1608.9,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 294.26,
+            "flight": 432.73,
+            "train": 60.58
+        },
+        "country": "Turkey",
+        "destination": "Istanbul",
+        "distance_km": 1730.92,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 300.17,
+            "flight": 441.42,
+            "train": 61.8
+        },
+        "country": "Tunisia",
+        "destination": "Tunis",
+        "distance_km": 1765.68,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 306.52,
+            "flight": 450.76,
+            "train": 63.11
+        },
+        "country": "Greece",
+        "destination": "Athens",
+        "distance_km": 1803.04,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 314.53,
+            "flight": 462.54,
+            "train": 64.76
+        },
+        "country": "Malta",
+        "destination": "Valletta",
+        "distance_km": 1850.17,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 317.77,
+            "flight": 467.3,
+            "train": 65.42
+        },
+        "country": "Spain",
+        "destination": "Madrid",
+        "distance_km": 1869.21,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 327.98,
+            "flight": 482.32,
+            "train": 67.53
+        },
+        "country": "Algeria",
+        "destination": "Algiers",
+        "distance_km": 1929.3,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 346.4,
+            "flight": 509.41,
+            "train": 71.32
+        },
+        "country": "Turkey",
+        "destination": "Ankara",
+        "distance_km": 2037.62,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 371.03,
+            "flight": 545.64,
+            "train": 76.39
+        },
+        "country": "Libya",
+        "destination": "Tripoli",
+        "distance_km": 2182.55,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 393.05,
+            "flight": 578.02,
+            "train": 80.92
+        },
+        "country": "Portugal",
+        "destination": "Lisbon",
+        "distance_km": 2312.07,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 406.01,
+            "flight": 597.07,
+            "train": 83.59
+        },
+        "country": "Iceland",
+        "destination": "Reykjav\u00edk",
+        "distance_km": 2388.3,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 423.32,
+            "flight": 622.53,
+            "train": 87.15
+        },
+        "country": "Cyprus",
+        "destination": "Nicosia",
+        "distance_km": 2490.13,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 443.78,
+            "flight": 652.62,
+            "train": 91.37
+        },
+        "country": "Morocco",
+        "destination": "Rabat",
+        "distance_km": 2610.46,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 447.5,
+            "flight": 658.09,
+            "train": 92.13
+        },
+        "country": "Georgia",
+        "destination": "Tbilisi",
+        "distance_km": 2632.36,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 457.08,
+            "flight": 672.17,
+            "train": 94.1
+        },
+        "country": "Morocco",
+        "destination": "Casablanca",
+        "distance_km": 2688.7,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 462.06,
+            "flight": 679.51,
+            "train": 95.13
+        },
+        "country": "Lebanon",
+        "destination": "Beirut",
+        "distance_km": 2718.03,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 462.92,
+            "flight": 680.76,
+            "train": 95.31
+        },
+        "country": "Armenia",
+        "destination": "Yerevan",
+        "distance_km": 2723.04,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 474.82,
+            "flight": 698.26,
+            "train": 97.76
+        },
+        "country": "Syria",
+        "destination": "Damascus",
+        "distance_km": 2793.04,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 484.48,
+            "flight": 712.47,
+            "train": 99.75
+        },
+        "country": "Israel",
+        "destination": "Tel Aviv",
+        "distance_km": 2849.87,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 491.6,
+            "flight": 722.95,
+            "train": 101.21
+        },
+        "country": "Egypt",
+        "destination": "Cairo",
+        "distance_km": 2891.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 493.01,
+            "flight": 725.02,
+            "train": 101.5
+        },
+        "country": "Israel",
+        "destination": "Jerusalem",
+        "distance_km": 2900.08,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 496.27,
+            "flight": 729.81,
+            "train": 102.17
+        },
+        "country": "Jordan",
+        "destination": "Amman",
+        "distance_km": 2919.24,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 519.87,
+            "flight": 764.51,
+            "train": 107.03
+        },
+        "country": "Azerbaijan",
+        "destination": "Baku",
+        "distance_km": 3058.05,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 554.18,
+            "flight": 814.98,
+            "train": 114.1
+        },
+        "country": "Iraq",
+        "destination": "Baghdad",
+        "distance_km": 3259.91,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 596.4,
+            "flight": 877.06,
+            "train": 122.79
+        },
+        "country": "Iran",
+        "destination": "Tehran",
+        "distance_km": 3508.24,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 596.61,
+            "flight": 877.37,
+            "train": 122.83
+        },
+        "country": "Western Sahara",
+        "destination": "Bir Lehlou",
+        "distance_km": 3509.5,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 608.57,
+            "flight": 894.95,
+            "train": 125.29
+        },
+        "country": "Morocco",
+        "destination": "Laayoune",
+        "distance_km": 3579.79,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 645.86,
+            "flight": 949.8,
+            "train": 132.97
+        },
+        "country": "Turkmenistan",
+        "destination": "Ashgabat",
+        "distance_km": 3799.2,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 648.9,
+            "flight": 954.26,
+            "train": 133.6
+        },
+        "country": "Kuwait",
+        "destination": "Kuwait City",
+        "distance_km": 3817.03,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 659.51,
+            "flight": 969.86,
+            "train": 135.78
+        },
+        "country": "Kazakhstan",
+        "destination": "Nur-Sultan",
+        "distance_km": 3879.45,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 709.91,
+            "flight": 1043.99,
+            "train": 146.16
+        },
+        "country": "Saudi Arabia",
+        "destination": "Riyadh",
+        "distance_km": 4175.95,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 722.45,
+            "flight": 1062.43,
+            "train": 148.74
+        },
+        "country": "Bahrain",
+        "destination": "Manama",
+        "distance_km": 4249.73,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 731.99,
+            "flight": 1076.46,
+            "train": 150.7
+        },
+        "country": "Uzbekistan",
+        "destination": "Tashkent",
+        "distance_km": 4305.84,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 746.5,
+            "flight": 1097.79,
+            "train": 153.69
+        },
+        "country": "Qatar",
+        "destination": "Doha",
+        "distance_km": 4391.15,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 754.52,
+            "flight": 1109.59,
+            "train": 155.34
+        },
+        "country": "Sudan",
+        "destination": "Khartoum",
+        "distance_km": 4438.35,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 756.72,
+            "flight": 1112.82,
+            "train": 155.8
+        },
+        "country": "Niger",
+        "destination": "Niamey",
+        "distance_km": 4451.3,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 757.85,
+            "flight": 1114.49,
+            "train": 156.03
+        },
+        "country": "Tajikistan",
+        "destination": "Dushanbe",
+        "distance_km": 4457.95,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 764.19,
+            "flight": 1123.81,
+            "train": 157.33
+        },
+        "country": "Chad",
+        "destination": "N'Djamena",
+        "distance_km": 4495.25,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 774.75,
+            "flight": 1139.33,
+            "train": 159.51
+        },
+        "country": "Kyrgyzstan",
+        "destination": "Bishkek",
+        "distance_km": 4557.33,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 782.1,
+            "flight": 1150.14,
+            "train": 161.02
+        },
+        "country": "Mauritania",
+        "destination": "Nouakchott",
+        "distance_km": 4600.58,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 785.85,
+            "flight": 1155.67,
+            "train": 161.79
+        },
+        "country": "United Arab Emirates",
+        "destination": "Dubai",
+        "distance_km": 4622.67,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 787.89,
+            "flight": 1158.65,
+            "train": 162.21
+        },
+        "country": "United Arab Emirates",
+        "destination": "Abu Dhabi",
+        "distance_km": 4634.62,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 792.01,
+            "flight": 1164.73,
+            "train": 163.06
+        },
+        "country": "Burkina Faso",
+        "destination": "Ouagadougou",
+        "distance_km": 4658.91,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 800.04,
+            "flight": 1176.53,
+            "train": 164.71
+        },
+        "country": "Eritrea",
+        "destination": "Asmara",
+        "distance_km": 4706.13,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 812.39,
+            "flight": 1194.7,
+            "train": 167.26
+        },
+        "country": "Afghanistan",
+        "destination": "Kabul",
+        "distance_km": 4778.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 820.38,
+            "flight": 1206.45,
+            "train": 168.9
+        },
+        "country": "Mali",
+        "destination": "Bamako",
+        "distance_km": 4825.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 826.0,
+            "flight": 1214.71,
+            "train": 170.06
+        },
+        "country": "Nigeria",
+        "destination": "Abuja",
+        "distance_km": 4858.84,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 839.82,
+            "flight": 1235.03,
+            "train": 172.9
+        },
+        "country": "Yemen",
+        "destination": "Sanaa",
+        "distance_km": 4940.13,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 845.01,
+            "flight": 1242.66,
+            "train": 173.97
+        },
+        "country": "Oman",
+        "destination": "Muscat",
+        "distance_km": 4970.62,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 851.22,
+            "flight": 1251.79,
+            "train": 175.25
+        },
+        "country": "Senegal",
+        "destination": "Dakar",
+        "distance_km": 5007.16,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 865.75,
+            "flight": 1273.16,
+            "train": 178.24
+        },
+        "country": "The Gambia",
+        "destination": "Banjul",
+        "distance_km": 5092.62,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 868.68,
+            "flight": 1277.46,
+            "train": 178.84
+        },
+        "country": "Pakistan",
+        "destination": "Islamabad",
+        "distance_km": 5109.85,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 884.72,
+            "flight": 1301.06,
+            "train": 182.15
+        },
+        "country": "Nigeria",
+        "destination": "Lagos",
+        "distance_km": 5204.22,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 885.49,
+            "flight": 1302.19,
+            "train": 182.31
+        },
+        "country": "Guinea Bissau",
+        "destination": "Bissau",
+        "distance_km": 5208.77,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 886.19,
+            "flight": 1303.22,
+            "train": 182.45
+        },
+        "country": "Benin",
+        "destination": "Porto-Novo",
+        "distance_km": 5212.89,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 888.0,
+            "flight": 1305.88,
+            "train": 182.82
+        },
+        "country": "Benin",
+        "destination": "Cotonou",
+        "distance_km": 5223.53,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 895.8,
+            "flight": 1317.36,
+            "train": 184.43
+        },
+        "country": "Djibouti",
+        "destination": "Djibouti",
+        "distance_km": 5269.44,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 897.04,
+            "flight": 1319.17,
+            "train": 184.68
+        },
+        "country": "Togo",
+        "destination": "Lom\u00e9",
+        "distance_km": 5276.69,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 899.69,
+            "flight": 1323.07,
+            "train": 185.23
+        },
+        "country": "Cape Verde",
+        "destination": "Praia",
+        "distance_km": 5292.3,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 907.4,
+            "flight": 1334.42,
+            "train": 186.82
+        },
+        "country": "China",
+        "destination": "\u00dcr\u00fcmqi",
+        "distance_km": 5337.67,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 909.11,
+            "flight": 1336.92,
+            "train": 187.17
+        },
+        "country": "Ethiopia",
+        "destination": "Addis Ababa",
+        "distance_km": 5347.68,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 911.06,
+            "flight": 1339.79,
+            "train": 187.57
+        },
+        "country": "Ivory Coast",
+        "destination": "Yamoussoukro",
+        "distance_km": 5359.17,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 912.32,
+            "flight": 1341.64,
+            "train": 187.83
+        },
+        "country": "Guinea",
+        "destination": "Conakry",
+        "distance_km": 5366.56,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 912.81,
+            "flight": 1342.36,
+            "train": 187.93
+        },
+        "country": "Ghana",
+        "destination": "Accra",
+        "distance_km": 5369.46,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 913.82,
+            "flight": 1343.85,
+            "train": 188.14
+        },
+        "country": "Central African Republic",
+        "destination": "Bangui",
+        "distance_km": 5375.4,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 920.14,
+            "flight": 1353.14,
+            "train": 189.44
+        },
+        "country": "Cameroon",
+        "destination": "Yaound\u00e9",
+        "distance_km": 5412.58,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 924.74,
+            "flight": 1359.91,
+            "train": 190.39
+        },
+        "country": "Equatorial Guinea",
+        "destination": "Malabo",
+        "distance_km": 5439.65,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 927.94,
+            "flight": 1364.62,
+            "train": 191.05
+        },
+        "country": "Sierra Leone",
+        "destination": "Freetown",
+        "distance_km": 5458.47,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 932.62,
+            "flight": 1371.51,
+            "train": 192.01
+        },
+        "country": "Ivory Coast",
+        "destination": "Abidjan",
+        "distance_km": 5486.03,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 937.88,
+            "flight": 1379.23,
+            "train": 193.09
+        },
+        "country": "Somaliland",
+        "destination": "Hargeisa",
+        "distance_km": 5516.93,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 945.04,
+            "flight": 1389.76,
+            "train": 194.57
+        },
+        "country": "South Sudan",
+        "destination": "Juba",
+        "distance_km": 5559.03,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 950.6,
+            "flight": 1397.95,
+            "train": 195.71
+        },
+        "country": "Liberia",
+        "destination": "Monrovia",
+        "distance_km": 5591.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 982.85,
+            "flight": 1445.37,
+            "train": 202.35
+        },
+        "country": "India",
+        "destination": "New Delhi",
+        "distance_km": 5781.48,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 987.48,
+            "flight": 1452.18,
+            "train": 203.31
+        },
+        "country": "Gabon",
+        "destination": "Libreville",
+        "distance_km": 5808.72,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 992.12,
+            "flight": 1459.0,
+            "train": 204.26
+        },
+        "country": "Sao Tome and Principe",
+        "destination": "S\u00e3o Tom\u00e9",
+        "distance_km": 5836.01,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1032.34,
+            "flight": 1518.15,
+            "train": 212.54
+        },
+        "country": "Uganda",
+        "destination": "Kampala",
+        "distance_km": 6072.61,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1041.87,
+            "flight": 1532.16,
+            "train": 214.5
+        },
+        "country": "Canada",
+        "destination": "Ottawa",
+        "distance_km": 6128.64,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1052.31,
+            "flight": 1547.52,
+            "train": 216.65
+        },
+        "country": "Mongolia",
+        "destination": "Ulaanbaatar",
+        "distance_km": 6190.07,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1063.29,
+            "flight": 1563.66,
+            "train": 218.91
+        },
+        "country": "Rwanda",
+        "destination": "Kigali",
+        "distance_km": 6254.63,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1069.29,
+            "flight": 1572.48,
+            "train": 220.15
+        },
+        "country": "India",
+        "destination": "Mumbai",
+        "distance_km": 6289.93,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1073.69,
+            "flight": 1578.96,
+            "train": 221.05
+        },
+        "country": "Congo (Brazzaville)",
+        "destination": "Brazzaville",
+        "distance_km": 6315.84,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1075.04,
+            "flight": 1580.94,
+            "train": 221.33
+        },
+        "country": "Congo (Kinshasa)",
+        "destination": "Kinshasa",
+        "distance_km": 6323.77,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1077.62,
+            "flight": 1584.74,
+            "train": 221.86
+        },
+        "country": "Somalia",
+        "destination": "Mogadishu",
+        "distance_km": 6338.94,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1082.83,
+            "flight": 1592.39,
+            "train": 222.94
+        },
+        "country": "Kenya",
+        "destination": "Nairobi",
+        "distance_km": 6369.58,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1084.64,
+            "flight": 1595.06,
+            "train": 223.31
+        },
+        "country": "United States of America",
+        "destination": "New York",
+        "distance_km": 6380.24,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1086.96,
+            "flight": 1598.46,
+            "train": 223.78
+        },
+        "country": "Burundi",
+        "destination": "Bujumbura",
+        "distance_km": 6393.85,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1088.18,
+            "flight": 1600.26,
+            "train": 224.04
+        },
+        "country": "Nepal",
+        "destination": "Kathmandu",
+        "distance_km": 6401.06,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1100.59,
+            "flight": 1618.51,
+            "train": 226.59
+        },
+        "country": "Canada",
+        "destination": "Toronto",
+        "distance_km": 6474.05,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1140.5,
+            "flight": 1677.21,
+            "train": 234.81
+        },
+        "country": "United States of America",
+        "destination": "Washington,  D.C.",
+        "distance_km": 6708.82,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1141.04,
+            "flight": 1678.0,
+            "train": 234.92
+        },
+        "country": "Bhutan",
+        "destination": "Thimphu",
+        "distance_km": 6711.98,
+        "category": "wellness"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1159.83,
+            "flight": 1705.64,
+            "train": 238.79
+        },
+        "country": "Angola",
+        "destination": "Luanda",
+        "distance_km": 6822.54,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1166.4,
+            "flight": 1715.3,
+            "train": 240.14
+        },
+        "country": "Tanzania",
+        "destination": "Dodoma",
+        "distance_km": 6861.19,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1195.89,
+            "flight": 1758.66,
+            "train": 246.21
+        },
+        "country": "India",
+        "destination": "Kolkata",
+        "distance_km": 7034.65,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1196.06,
+            "flight": 1758.91,
+            "train": 246.25
+        },
+        "country": "Tanzania",
+        "destination": "Dar es Salaam",
+        "distance_km": 7035.66,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1202.36,
+            "flight": 1768.18,
+            "train": 247.54
+        },
+        "country": "Bangladesh",
+        "destination": "Dhaka",
+        "distance_km": 7072.7,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1205.94,
+            "flight": 1773.44,
+            "train": 248.28
+        },
+        "country": "United States of America",
+        "destination": "Chicago",
+        "distance_km": 7093.74,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1211.94,
+            "flight": 1782.26,
+            "train": 249.52
+        },
+        "country": "India",
+        "destination": "Bengaluru",
+        "distance_km": 7129.05,
+        "category": "learning"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1250.25,
+            "flight": 1838.6,
+            "train": 257.4
+        },
+        "country": "China",
+        "destination": "Beijing",
+        "distance_km": 7354.42,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1257.1,
+            "flight": 1848.68,
+            "train": 258.82
+        },
+        "country": "China",
+        "destination": "Chengdu",
+        "distance_km": 7394.72,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1271.49,
+            "flight": 1869.84,
+            "train": 261.78
+        },
+        "country": "Seychelles",
+        "destination": "Victoria",
+        "distance_km": 7479.34,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1277.19,
+            "flight": 1878.22,
+            "train": 262.95
+        },
+        "country": "Antigua and Barbuda",
+        "destination": "Saint John's",
+        "distance_km": 7512.88,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1284.48,
+            "flight": 1888.94,
+            "train": 264.45
+        },
+        "country": "Saint Kitts and Nevis",
+        "destination": "Basseterre",
+        "distance_km": 7555.77,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1287.05,
+            "flight": 1892.71,
+            "train": 264.98
+        },
+        "country": "United States of America",
+        "destination": "Atlanta",
+        "distance_km": 7570.85,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1298.44,
+            "flight": 1909.48,
+            "train": 267.33
+        },
+        "country": "Dominica",
+        "destination": "Roseau",
+        "distance_km": 7637.91,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1300.42,
+            "flight": 1912.39,
+            "train": 267.73
+        },
+        "country": "Malawi",
+        "destination": "Lilongwe",
+        "distance_km": 7649.54,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1302.22,
+            "flight": 1915.02,
+            "train": 268.1
+        },
+        "country": "Maldives",
+        "destination": "Mal\u00e9",
+        "distance_km": 7660.09,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1307.08,
+            "flight": 1922.17,
+            "train": 269.1
+        },
+        "country": "Zambia",
+        "destination": "Lusaka",
+        "distance_km": 7688.69,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1307.23,
+            "flight": 1922.4,
+            "train": 269.14
+        },
+        "country": "Comoros",
+        "destination": "Moroni",
+        "distance_km": 7689.61,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1310.54,
+            "flight": 1927.27,
+            "train": 269.82
+        },
+        "country": "Barbados",
+        "destination": "Bridgetown",
+        "distance_km": 7709.06,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1313.11,
+            "flight": 1931.04,
+            "train": 270.35
+        },
+        "country": "Saint Lucia",
+        "destination": "Castries",
+        "distance_km": 7724.17,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1324.4,
+            "flight": 1947.65,
+            "train": 272.67
+        },
+        "country": "Myanmar",
+        "destination": "Naypyidaw",
+        "distance_km": 7790.6,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1328.15,
+            "flight": 1953.16,
+            "train": 273.44
+        },
+        "country": "Saint Vincent and the Grenadines",
+        "destination": "Kingstown",
+        "distance_km": 7812.62,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1328.95,
+            "flight": 1954.34,
+            "train": 273.61
+        },
+        "country": "Sri Lanka",
+        "destination": "Colombo",
+        "distance_km": 7817.37,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1330.46,
+            "flight": 1956.57,
+            "train": 273.92
+        },
+        "country": "Sri Lanka",
+        "destination": "Sri Jayawardenepura Kotte",
+        "distance_km": 7826.26,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1337.95,
+            "flight": 1967.58,
+            "train": 275.46
+        },
+        "country": "The Bahamas",
+        "destination": "Nassau",
+        "distance_km": 7870.31,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1348.67,
+            "flight": 1983.33,
+            "train": 277.67
+        },
+        "country": "North Korea",
+        "destination": "Pyongyang",
+        "distance_km": 7933.33,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1349.93,
+            "flight": 1985.19,
+            "train": 277.93
+        },
+        "country": "Dominican Republic",
+        "destination": "Santo Domingo",
+        "distance_km": 7940.74,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1350.44,
+            "flight": 1985.94,
+            "train": 278.03
+        },
+        "country": "Grenada",
+        "destination": "Saint George's",
+        "distance_km": 7943.77,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1356.11,
+            "flight": 1994.29,
+            "train": 279.2
+        },
+        "country": "Canada",
+        "destination": "Vancouver",
+        "distance_km": 7977.15,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1359.22,
+            "flight": 1998.85,
+            "train": 279.84
+        },
+        "country": "United States of America",
+        "destination": "Miami",
+        "distance_km": 7995.41,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1360.75,
+            "flight": 2001.11,
+            "train": 280.15
+        },
+        "country": "Zimbabwe",
+        "destination": "Harare",
+        "distance_km": 8004.43,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1368.4,
+            "flight": 2012.35,
+            "train": 281.73
+        },
+        "country": "Myanmar",
+        "destination": "Yangon",
+        "distance_km": 8049.38,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1368.67,
+            "flight": 2012.76,
+            "train": 281.79
+        },
+        "country": "Trinidad and Tobago",
+        "destination": "Port-of-Spain",
+        "distance_km": 8051.02,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1369.15,
+            "flight": 2013.46,
+            "train": 281.88
+        },
+        "country": "Suriname",
+        "destination": "Paramaribo",
+        "distance_km": 8053.84,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1376.68,
+            "flight": 2024.53,
+            "train": 283.43
+        },
+        "country": "Haiti",
+        "destination": "Port-au-Prince",
+        "distance_km": 8098.12,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1381.74,
+            "flight": 2031.98,
+            "train": 284.48
+        },
+        "country": "South Korea",
+        "destination": "Seoul",
+        "distance_km": 8127.91,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1388.23,
+            "flight": 2041.52,
+            "train": 285.81
+        },
+        "country": "Guyana",
+        "destination": "Georgetown",
+        "distance_km": 8166.07,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1388.38,
+            "flight": 2041.73,
+            "train": 285.84
+        },
+        "country": "United States of America",
+        "destination": "Denver",
+        "distance_km": 8166.93,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1415.76,
+            "flight": 2081.99,
+            "train": 291.48
+        },
+        "country": "Vietnam",
+        "destination": "Hanoi",
+        "distance_km": 8327.97,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1420.74,
+            "flight": 2089.32,
+            "train": 292.51
+        },
+        "country": "Namibia",
+        "destination": "Windhoek",
+        "distance_km": 8357.29,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1421.39,
+            "flight": 2090.28,
+            "train": 292.64
+        },
+        "country": "Cuba",
+        "destination": "Havana",
+        "distance_km": 8361.12,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1424.4,
+            "flight": 2094.71,
+            "train": 293.26
+        },
+        "country": "Laos",
+        "destination": "Vientiane",
+        "distance_km": 8378.85,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1427.39,
+            "flight": 2099.1,
+            "train": 293.87
+        },
+        "country": "China",
+        "destination": "Shanghai",
+        "distance_km": 8396.39,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1432.91,
+            "flight": 2107.21,
+            "train": 295.01
+        },
+        "country": "Venezuela",
+        "destination": "Caracas",
+        "distance_km": 8428.86,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1435.18,
+            "flight": 2110.56,
+            "train": 295.48
+        },
+        "country": "Jamaica",
+        "destination": "Kingston",
+        "distance_km": 8442.22,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1455.46,
+            "flight": 2140.38,
+            "train": 299.65
+        },
+        "country": "United States of America",
+        "destination": "Houston",
+        "distance_km": 8561.53,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1461.79,
+            "flight": 2149.69,
+            "train": 300.96
+        },
+        "country": "Madagascar",
+        "destination": "Antananarivo",
+        "distance_km": 8598.75,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1462.82,
+            "flight": 2151.21,
+            "train": 301.17
+        },
+        "country": "Thailand",
+        "destination": "Bangkok",
+        "distance_km": 8604.85,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1473.26,
+            "flight": 2166.55,
+            "train": 303.32
+        },
+        "country": "Botswana",
+        "destination": "Gaborone",
+        "distance_km": 8666.21,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1487.74,
+            "flight": 2187.85,
+            "train": 306.3
+        },
+        "country": "Hong Kong S.A.R.",
+        "destination": "Hong Kong",
+        "distance_km": 8751.42,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1495.41,
+            "flight": 2199.13,
+            "train": 307.88
+        },
+        "country": "Japan",
+        "destination": "Kyoto",
+        "distance_km": 8796.54,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1497.56,
+            "flight": 2202.3,
+            "train": 308.32
+        },
+        "country": "Japan",
+        "destination": "\u014csaka",
+        "distance_km": 8809.19,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1498.86,
+            "flight": 2204.21,
+            "train": 308.59
+        },
+        "country": "South Africa",
+        "destination": "Pretoria",
+        "distance_km": 8816.82,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1506.97,
+            "flight": 2216.14,
+            "train": 310.26
+        },
+        "country": "South Africa",
+        "destination": "Johannesburg",
+        "distance_km": 8864.54,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1516.26,
+            "flight": 2229.8,
+            "train": 312.17
+        },
+        "country": "Japan",
+        "destination": "Tokyo",
+        "distance_km": 8919.18,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1516.89,
+            "flight": 2230.72,
+            "train": 312.3
+        },
+        "country": "Mozambique",
+        "destination": "Maputo",
+        "distance_km": 8922.88,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1518.8,
+            "flight": 2233.53,
+            "train": 312.69
+        },
+        "country": "eSwatini",
+        "destination": "Mbabane",
+        "distance_km": 8934.13,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1521.8,
+            "flight": 2237.94,
+            "train": 313.31
+        },
+        "country": "eSwatini",
+        "destination": "Lobamba",
+        "distance_km": 8951.76,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1522.94,
+            "flight": 2239.62,
+            "train": 313.55
+        },
+        "country": "Taiwan",
+        "destination": "Taipei",
+        "distance_km": 8958.49,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1545.7,
+            "flight": 2273.09,
+            "train": 318.23
+        },
+        "country": "Cambodia",
+        "destination": "Phnom Penh",
+        "distance_km": 9092.35,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1547.94,
+            "flight": 2276.38,
+            "train": 318.69
+        },
+        "country": "United States of America",
+        "destination": "San Francisco",
+        "distance_km": 9105.52,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1552.88,
+            "flight": 2283.64,
+            "train": 319.71
+        },
+        "country": "Mauritius",
+        "destination": "Port Louis",
+        "distance_km": 9134.57,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1557.77,
+            "flight": 2290.84,
+            "train": 320.72
+        },
+        "country": "South Africa",
+        "destination": "Bloemfontein",
+        "distance_km": 9163.35,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1564.4,
+            "flight": 2300.59,
+            "train": 322.08
+        },
+        "country": "Lesotho",
+        "destination": "Maseru",
+        "distance_km": 9202.36,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1567.65,
+            "flight": 2305.37,
+            "train": 322.75
+        },
+        "country": "Mexico",
+        "destination": "Monterrey",
+        "distance_km": 9221.48,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1578.77,
+            "flight": 2321.72,
+            "train": 325.04
+        },
+        "country": "Belize",
+        "destination": "Belmopan",
+        "distance_km": 9286.89,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1583.18,
+            "flight": 2328.21,
+            "train": 325.95
+        },
+        "country": "United States of America",
+        "destination": "Los Angeles",
+        "distance_km": 9312.83,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1600.46,
+            "flight": 2353.62,
+            "train": 329.51
+        },
+        "country": "Panama",
+        "destination": "Panama City",
+        "distance_km": 9414.48,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1603.42,
+            "flight": 2357.98,
+            "train": 330.12
+        },
+        "country": "Colombia",
+        "destination": "Bogota",
+        "distance_km": 9431.9,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1609.52,
+            "flight": 2366.94,
+            "train": 331.37
+        },
+        "country": "Honduras",
+        "destination": "Tegucigalpa",
+        "distance_km": 9467.77,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1628.48,
+            "flight": 2394.83,
+            "train": 335.28
+        },
+        "country": "Nicaragua",
+        "destination": "Managua",
+        "distance_km": 9579.31,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1630.61,
+            "flight": 2397.95,
+            "train": 335.71
+        },
+        "country": "Brazil",
+        "destination": "Bras\u00edlia",
+        "distance_km": 9591.82,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1634.19,
+            "flight": 2403.22,
+            "train": 336.45
+        },
+        "country": "Malaysia",
+        "destination": "Kuala Lumpur",
+        "distance_km": 9612.88,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1636.07,
+            "flight": 2405.98,
+            "train": 336.84
+        },
+        "country": "South Africa",
+        "destination": "Cape Town",
+        "distance_km": 9623.91,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1637.23,
+            "flight": 2407.7,
+            "train": 337.08
+        },
+        "country": "El Salvador",
+        "destination": "San Salvador",
+        "distance_km": 9630.79,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1637.5,
+            "flight": 2408.09,
+            "train": 337.13
+        },
+        "country": "Costa Rica",
+        "destination": "San Jos\u00e9",
+        "distance_km": 9632.38,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1637.76,
+            "flight": 2408.48,
+            "train": 337.19
+        },
+        "country": "Guatemala",
+        "destination": "Guatemala City",
+        "distance_km": 9633.91,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1638.05,
+            "flight": 2408.9,
+            "train": 337.25
+        },
+        "country": "Malaysia",
+        "destination": "Putrajaya",
+        "distance_km": 9635.6,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1644.76,
+            "flight": 2418.77,
+            "train": 338.63
+        },
+        "country": "Philippines",
+        "destination": "Baguio",
+        "distance_km": 9675.09,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1653.3,
+            "flight": 2431.32,
+            "train": 340.39
+        },
+        "country": "Mexico",
+        "destination": "Mexico City",
+        "distance_km": 9725.29,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1677.17,
+            "flight": 2466.42,
+            "train": 345.3
+        },
+        "country": "Philippines",
+        "destination": "Manila",
+        "distance_km": 9865.68,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1687.08,
+            "flight": 2481.0,
+            "train": 347.34
+        },
+        "country": "Singapore",
+        "destination": "Singapore",
+        "distance_km": 9924.0,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1702.15,
+            "flight": 2503.17,
+            "train": 350.44
+        },
+        "country": "Brazil",
+        "destination": "Rio de Janeiro",
+        "distance_km": 10012.68,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1726.36,
+            "flight": 2538.76,
+            "train": 355.43
+        },
+        "country": "Ecuador",
+        "destination": "Quito",
+        "distance_km": 10155.04,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1742.99,
+            "flight": 2563.21,
+            "train": 358.85
+        },
+        "country": "Brazil",
+        "destination": "S\u00e3o Paulo",
+        "distance_km": 10252.86,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1759.43,
+            "flight": 2587.4,
+            "train": 362.24
+        },
+        "country": "Brunei",
+        "destination": "Bandar Seri Begawan",
+        "distance_km": 10349.61,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1833.2,
+            "flight": 2695.88,
+            "train": 377.42
+        },
+        "country": "Indonesia",
+        "destination": "Jakarta",
+        "distance_km": 10783.51,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1853.0,
+            "flight": 2724.99,
+            "train": 381.5
+        },
+        "country": "Bolivia",
+        "destination": "La Paz",
+        "distance_km": 10899.98,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1859.75,
+            "flight": 2734.93,
+            "train": 382.89
+        },
+        "country": "Bolivia",
+        "destination": "Sucre",
+        "distance_km": 10939.72,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1875.71,
+            "flight": 2758.4,
+            "train": 386.18
+        },
+        "country": "Paraguay",
+        "destination": "Asunci\u00f3n",
+        "distance_km": 11033.59,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1886.65,
+            "flight": 2774.48,
+            "train": 388.43
+        },
+        "country": "Peru",
+        "destination": "Lima",
+        "distance_km": 11097.92,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 1929.72,
+            "flight": 2837.82,
+            "train": 397.3
+        },
+        "country": "Palau",
+        "destination": "Melekeok",
+        "distance_km": 11351.3,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2007.83,
+            "flight": 2952.69,
+            "train": 413.38
+        },
+        "country": "Uruguay",
+        "destination": "Montevideo",
+        "distance_km": 11810.76,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2024.69,
+            "flight": 2977.49,
+            "train": 416.85
+        },
+        "country": "Argentina",
+        "destination": "Buenos Aires",
+        "distance_km": 11909.97,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2083.08,
+            "flight": 3063.36,
+            "train": 428.87
+        },
+        "country": "East Timor",
+        "destination": "Dili",
+        "distance_km": 12253.44,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2129.25,
+            "flight": 3131.25,
+            "train": 438.37
+        },
+        "country": "Chile",
+        "destination": "Santiago",
+        "distance_km": 12524.99,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2133.42,
+            "flight": 3137.38,
+            "train": 439.23
+        },
+        "country": "Chile",
+        "destination": "Valpara\u00edso",
+        "distance_km": 12549.53,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2144.31,
+            "flight": 3153.39,
+            "train": 441.48
+        },
+        "country": "Federated States of Micronesia",
+        "destination": "Palikir",
+        "distance_km": 12613.58,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2220.99,
+            "flight": 3266.16,
+            "train": 457.26
+        },
+        "country": "Marshall Islands",
+        "destination": "Majuro",
+        "distance_km": 13064.65,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2326.67,
+            "flight": 3421.57,
+            "train": 479.02
+        },
+        "country": "Papua New Guinea",
+        "destination": "Port Moresby",
+        "distance_km": 13686.29,
+        "category": "adventure"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2334.23,
+            "flight": 3432.69,
+            "train": 480.58
+        },
+        "country": "Kiribati",
+        "destination": "Tarawa",
+        "distance_km": 13730.77,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2440.79,
+            "flight": 3589.39,
+            "train": 502.52
+        },
+        "country": "Solomon Islands",
+        "destination": "Honiara",
+        "distance_km": 14357.58,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2542.55,
+            "flight": 3739.04,
+            "train": 523.47
+        },
+        "country": "Tuvalu",
+        "destination": "Funafuti",
+        "distance_km": 14956.15,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2647.42,
+            "flight": 3893.26,
+            "train": 545.06
+        },
+        "country": "Vanuatu",
+        "destination": "Port Vila",
+        "distance_km": 15573.06,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2667.32,
+            "flight": 3922.53,
+            "train": 549.15
+        },
+        "country": "Samoa",
+        "destination": "Apia",
+        "distance_km": 15690.11,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2715.69,
+            "flight": 3993.66,
+            "train": 559.11
+        },
+        "country": "Australia",
+        "destination": "Melbourne",
+        "distance_km": 15974.63,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2715.87,
+            "flight": 3993.93,
+            "train": 559.15
+        },
+        "country": "Fiji",
+        "destination": "Suva",
+        "distance_km": 15975.7,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2731.37,
+            "flight": 4016.73,
+            "train": 562.34
+        },
+        "country": "Australia",
+        "destination": "Canberra",
+        "distance_km": 16066.91,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2736.49,
+            "flight": 4024.25,
+            "train": 563.4
+        },
+        "country": "Australia",
+        "destination": "Sydney",
+        "distance_km": 16097.01,
+        "category": "culture"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 2796.16,
+            "flight": 4111.99,
+            "train": 575.68
+        },
+        "country": "Tonga",
+        "destination": "Nuku'alofa",
+        "distance_km": 16447.98,
+        "category": "relaxation"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 3016.97,
+            "flight": 4436.72,
+            "train": 621.14
+        },
+        "country": "New Zealand",
+        "destination": "Auckland",
+        "distance_km": 17746.9,
+        "category": "photography"
+    },
+    {
+        "carbon_footprint_kg": {
+            "car": 3083.68,
+            "flight": 4534.83,
+            "train": 634.88
+        },
+        "country": "New Zealand",
+        "destination": "Wellington",
+        "distance_km": 18139.3,
+        "category": "culture"
+    }
+]
