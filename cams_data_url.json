@@ -1,0 +1,90 @@
+{
+    "aerosol": {
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/aerosol-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time"
+        ],
+        "type": "GET",
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/aerosol-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z",
+        "description": ""
+    },
+    "co": {
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/carbon-monoxide-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&layer_name=composition_co_850hpa",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/carbon-monoxide-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "formaldehyde": {
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/formaldehyde-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&layer_name=composition_hcho_surface",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/formaldehyde-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "no2": {
+        "example": "hhttps://charts.ecmwf.int/opencharts-api/v1/products/nitrogen-dioxide-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&layer_name=composition_no2_50hpa",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/nitrogen-dioxide-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "no2": {
+        "example": "hhttps://charts.ecmwf.int/opencharts-api/v1/products/nitrogen-dioxide-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&layer_name=composition_no2_50hpa",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/nitrogen-dioxide-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "dust": {
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/particulate-matter-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&projection=classical_eurasia&layer_name=composition_pm10",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/particulate-matter-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "projection",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "so2": {
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/sulfur-dioxide-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/sulphur-dioxide-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    },
+    "uv": {
+        "example": "https://charts.ecmwf.int/opencharts-api/v1/products/uvindex-forecasts/?base_time=2025-11-08T00%3A00%3A00Z&valid_time=2025-11-08T03%3A00%3A00Z&layer_name=composition_uvindex_clearsky",
+        "url": "https://charts.ecmwf.int/opencharts-api/v1/products/uvindex-forecasts/",
+        "params": [
+            "base_time",
+            "valid_time",
+            "layer_name"
+        ],
+        "type": "GET",
+        "description": ""
+    }
+}

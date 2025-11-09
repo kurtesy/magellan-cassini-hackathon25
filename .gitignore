@@ -1,0 +1,11 @@
+.cdsapirc
+*.grib
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+cache/
+*.pyc
+dataset/
